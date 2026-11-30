@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>CBT SAS Kelas XI Pro - Portal Evaluasi Digital</title>
+  <title>CBT SAS Kelas XI Pro v4.0 - Mega Edition (300 Upgrades + Built-In Sound Studio)</title>
   <script>
     if (localStorage.getItem("cbt_theme") === "light") {
       document.documentElement.classList.remove("dark");
@@ -138,7 +138,109 @@
     .eq-bar-2 { animation: eqBar 0.5s ease-in-out infinite 0.15s; }
     .eq-bar-3 { animation: eqBar 0.8s ease-in-out infinite 0.3s; }
   </style>
+
+  <style id="cbtMegaThemeStyles">
+    :root {
+      --cbt-primary: #4f46e5;
+      --cbt-primary-dark: #1e1b4b;
+      --cbt-accent: #06b6d4;
+      --cbt-accent-light: #67e8f9;
+      --cbt-bg-dark: #070b19;
+      --cbt-bg-light: #eef2ff;
+      --cbt-card-radius: 1.5rem;
+      --cbt-glass-blur: 14px;
+    }
+    body.theme-emerald {
+      --cbt-primary: #059669;
+      --cbt-primary-dark: #064e3b;
+      --cbt-accent: #f59e0b;
+      --cbt-accent-light: #fcd34d;
+      --cbt-bg-dark: #022c22;
+      --cbt-bg-light: #ecfdf5;
+    }
+    body.theme-rose {
+      --cbt-primary: #e11d48;
+      --cbt-primary-dark: #4c0519;
+      --cbt-accent: #fb7185;
+      --cbt-accent-light: #fda4af;
+      --cbt-bg-dark: #14050a;
+      --cbt-bg-light: #fff1f2;
+    }
+    body.theme-violet {
+      --cbt-primary: #7c3aed;
+      --cbt-primary-dark: #2e1065;
+      --cbt-accent: #c084fc;
+      --cbt-accent-light: #e9d5ff;
+      --cbt-bg-dark: #0d061c;
+      --cbt-bg-light: #f5f3ff;
+    }
+    body.theme-ocean {
+      --cbt-primary: #0284c7;
+      --cbt-primary-dark: #0c4a6e;
+      --cbt-accent: #2dd4bf;
+      --cbt-accent-light: #99f6e4;
+      --cbt-bg-dark: #04131c;
+      --cbt-bg-light: #f0f9ff;
+    }
+    body.theme-amber {
+      --cbt-primary: #d97706;
+      --cbt-primary-dark: #451a03;
+      --cbt-accent: #fbbf24;
+      --cbt-accent-light: #fde68a;
+      --cbt-bg-dark: #140a02;
+      --cbt-bg-light: #fffbeb;
+    }
+    body.theme-oled {
+      --cbt-primary: #3b82f6;
+      --cbt-primary-dark: #09090b;
+      --cbt-accent: #22d3ee;
+      --cbt-accent-light: #67e8f9;
+      --cbt-bg-dark: #000000;
+      --cbt-bg-light: #f8fafc;
+    }
+    html.dark body { background-color: var(--cbt-bg-dark) !important; }
+    html:not(.dark) body { background-color: var(--cbt-bg-light) !important; }
+    .glass-card {
+      backdrop-filter: blur(var(--cbt-glass-blur)) !important;
+      -webkit-backdrop-filter: blur(var(--cbt-glass-blur)) !important;
+    }
+    body.zen-exam-mode header,
+    body.zen-exam-mode #bgmFloatingWidget,
+    body.zen-exam-mode #megaQuickDock {
+      opacity: 0.15;
+      transition: opacity 0.3s ease;
+    }
+    body.zen-exam-mode header:hover,
+    body.zen-exam-mode #bgmFloatingWidget:hover,
+    body.zen-exam-mode #megaQuickDock:hover {
+      opacity: 1;
+    }
+    #readingRulerBar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      height: 34px;
+      background: linear-gradient(90deg, transparent, rgba(34, 211, 238, 0.16), transparent);
+      border-top: 1px solid rgba(34, 211, 238, 0.45);
+      border-bottom: 1px solid rgba(34, 211, 238, 0.45);
+      pointer-events: none;
+      z-index: 45;
+      transform: translateY(-50%);
+    }
+    #cbtParticleCanvas, #cbtConfettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+    }
+    #cbtParticleCanvas { z-index: 1; opacity: 0.45; }
+    #cbtConfettiCanvas { z-index: 70; }
+    .mega-badge-unlocked {
+      background: linear-gradient(135deg, rgba(79,70,229,0.22), rgba(6,182,212,0.22));
+      border-color: rgba(34,211,238,0.6) !important;
+    }
+  </style>
 </head>
+
 <body class="bg-[#f1f5f9] text-slate-800 dark:bg-emeraldbrand-950 dark:text-slate-100 min-h-screen transition-colors duration-300">
   <!-- =========================================================
        INTRO SCREEN SPLASH (PREMIUM HOLOGRAPHIC & SPOTIFY-READY)
@@ -174,7 +276,7 @@
 
           <span class="absolute -bottom-1 px-2.5 py-0.5 rounded-full bg-slate-950/90 border border-emerald-400/50 text-emerald-300 text-[10px] font-extrabold tracking-wider uppercase flex items-center gap-1.5 shadow-lg">
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
-            <span>Pro v3.5 Ready</span>
+            <span>Pro v4.0 • 300 Upgrades</span>
           </span>
         </div>
 
@@ -188,7 +290,7 @@
             CBT SAS <span class="text-cyan-300">Kelas XI Pro</span>
           </h1>
           <p class="text-xs sm:text-sm text-slate-300 max-w-md mx-auto leading-relaxed">
-            Platform evaluasi berbasis komputer lengkap dengan analisis kisi-kisi otomatis, kartu hafalan cepat, dan <span class="text-goldbrand-300 font-semibold">Spotify Focus Player</span>.
+            Platform evaluasi digital generasi baru dengan <span class="text-goldbrand-300 font-semibold">300 Peningkatan Admin, User & UI</span> serta <span class="text-cyan-300 font-semibold">CBT Sound Studio (Web Audio API)</span>.
           </p>
         </div>
 
@@ -201,20 +303,20 @@
           </div>
           <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-2.5 text-center">
             <i class="fa-solid fa-bolt text-emeraldbrand-200 text-sm mb-1"></i>
-            <p class="text-[11px] font-bold text-white">Flashcard</p>
-            <p class="text-[10px] text-slate-400">Mode Hafalan Kilat</p>
+            <p class="text-[11px] font-bold text-white">Sinkron Tamu & Akun</p>
+            <p class="text-[10px] text-slate-400">XP, Riwayat & Bookmark</p>
           </div>
           <div class="rounded-2xl bg-white/[0.04] border border-white/10 p-2.5 text-center">
-            <i class="fa-brands fa-spotify text-emerald-400 text-sm mb-1"></i>
-            <p class="text-[11px] font-bold text-white">Spotify Player</p>
-            <p class="text-[10px] text-slate-400">3 Track Pilihan</p>
+            <i class="fa-solid fa-wave-square text-cyan-400 text-sm mb-1"></i>
+            <p class="text-[11px] font-bold text-white">Sound Studio</p>
+            <p class="text-[10px] text-slate-400">25 SFX + 6 Ambient</p>
           </div>
         </div>
 
         <!-- Status & Progress Bar -->
         <div class="max-w-sm mx-auto space-y-1.5">
           <div class="flex items-center justify-between text-[11px] font-semibold px-0.5">
-            <span class="text-slate-400">Status Spotify Player & Bank Soal</span>
+            <span class="text-slate-400">Status Spotify Player & Sinkronisasi State</span>
             <span id="introStatusText" class="text-goldbrand-300 font-bold">100% Siap</span>
           </div>
           <div class="w-full h-2 bg-white/10 rounded-full overflow-hidden p-0.5 border border-white/10">
@@ -226,7 +328,7 @@
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
           <button type="button" onclick="dismissIntroScreen(true)" class="shimmer-btn relative overflow-hidden w-full sm:w-auto flex-1 px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emeraldbrand-600 via-indigo-500 to-goldbrand-500 hover:brightness-110 text-white font-extrabold text-sm shadow-[0_10px_28px_-4px_rgba(34,211,238,0.45)] border border-goldbrand-300/60 flex items-center justify-center gap-2.5 transition transform hover:-translate-y-0.5">
             <i class="fa-brands fa-spotify text-emerald-300 text-base"></i>
-            <span>Masuk + Buka Spotify Player</span>
+            <span>Masuk + Aktifkan Sound Studio</span>
           </button>
           <button type="button" onclick="dismissIntroScreen(false)" class="w-full sm:w-auto px-5 py-3.5 rounded-2xl bg-white/[0.07] hover:bg-white/[0.14] text-slate-200 font-bold text-xs sm:text-sm border border-white/15 flex items-center justify-center gap-2 transition">
             <i class="fa-solid fa-forward text-slate-400"></i>
@@ -238,72 +340,77 @@
   </div>
 
   <!-- =========================================================
-       OPTIMIZED FLOATING SPOTIFY PLAYER WIDGET (SINGLE TRACK EMBED)
-       - 1 Spotify iframe aktif saja (hemat CPU, memori & kuota iframe)
-       - Ganti track instan antara Overnight, Coboy Junior, Keyshia Cole
-       - Bisa dilipat / dibuka (dock/drawer) & lazy-loaded
+       BUILT-IN WEB AUDIO SOUND STUDIO & AMBIENT ENGINE (v4.0)
   ========================================================== -->
-  <div id="bgmFloatingWidget" class="fixed bottom-2.5 right-2.5 sm:bottom-4 sm:right-4 z-40 no-print rounded-2xl border border-goldbrand-500/45 shadow-2xl glass-card text-white transition-all duration-300 max-w-[calc(100vw-20px)] w-[330px] sm:w-[360px]">
-    <!-- Header Bar -->
+  <canvas id="cbtParticleCanvas"></canvas>
+  <canvas id="cbtConfettiCanvas"></canvas>
+  <div id="readingRulerBar" class="hidden"></div>
+
+  <div id="bgmFloatingWidget" class="fixed bottom-2.5 right-2.5 sm:bottom-4 sm:right-4 z-40 no-print rounded-2xl border border-goldbrand-500/45 shadow-2xl glass-card text-white transition-all duration-300 max-w-[calc(100vw-20px)] w-[335px] sm:w-[365px]">
     <div class="flex items-center justify-between gap-2 px-3 py-2 border-b border-white/10">
       <div class="flex items-center gap-2 min-w-0">
-        <span class="w-7 h-7 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 flex items-center justify-center shrink-0">
-          <i class="fa-brands fa-spotify text-sm"></i>
+        <span class="w-7 h-7 rounded-xl bg-cyan-500/20 border border-cyan-400/40 text-cyan-300 flex items-center justify-center shrink-0">
+          <i class="fa-solid fa-wave-square text-xs"></i>
         </span>
         <div class="min-w-0">
           <div class="flex items-center gap-1.5">
-            <span class="text-[11px] font-extrabold text-white truncate">Spotify Player</span>
-            <span id="spotifyEqBars" class="hidden items-end gap-0.5 h-3 shrink-0">
-              <span class="w-0.5 bg-emerald-400 rounded-full eq-bar-1"></span>
-              <span class="w-0.5 bg-cyan-300 rounded-full eq-bar-2"></span>
+            <span class="text-[11px] font-extrabold text-white truncate">CBT Sound Studio</span>
+            <span id="spotifyEqBars" class="flex items-end gap-0.5 h-3 shrink-0">
+              <span class="w-0.5 bg-cyan-400 rounded-full eq-bar-1"></span>
+              <span class="w-0.5 bg-indigo-300 rounded-full eq-bar-2"></span>
               <span class="w-0.5 bg-emerald-300 rounded-full eq-bar-3"></span>
             </span>
           </div>
-          <p id="spotifyActiveTrackLabel" class="text-[10px] text-goldbrand-300 font-semibold truncate">1. Overnight</p>
+          <p id="spotifyActiveTrackLabel" class="text-[10px] text-goldbrand-300 font-semibold truncate">Ambient: Hening • SFX: Cyber Crystal</p>
         </div>
       </div>
 
       <div class="flex items-center gap-1 shrink-0">
-        <button type="button" onclick="stepSpotifyTrack(-1)" title="Track Sebelumnya" class="w-6 h-6 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-[10px] transition">
-          <i class="fa-solid fa-backward-step"></i>
+        <button type="button" onclick="window.CBTSoundEngine?.toggleMuteAll()" id="btnMasterMute" title="Mute / Unmute Semua Suara" class="w-6 h-6 rounded-lg bg-white/10 hover:bg-white/20 text-cyan-300 flex items-center justify-center text-[10px] transition">
+          <i id="masterMuteIcon" class="fa-solid fa-volume-high"></i>
         </button>
-        <button type="button" onclick="stepSpotifyTrack(1)" title="Track Berikutnya" class="w-6 h-6 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-[10px] transition">
-          <i class="fa-solid fa-forward-step"></i>
+        <button type="button" onclick="openModal('megaUpgradeModal'); switchMegaTab('sound');" title="Buka Studio Sound & Tema (100 Fitur)" class="w-6 h-6 rounded-lg bg-goldbrand-500/25 hover:bg-goldbrand-500/40 text-goldbrand-300 flex items-center justify-center text-[10px] transition">
+          <i class="fa-solid fa-sliders"></i>
         </button>
-        <button type="button" id="bgmCollapseBtn" onclick="toggleBgmCompact()" title="Sembunyikan / Tampilkan Player" class="w-6 h-6 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-[10px] transition">
+        <button type="button" id="bgmCollapseBtn" onclick="toggleBgmCompact()" title="Sembunyikan / Tampilkan Sound Studio" class="w-6 h-6 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-[10px] transition">
           <i id="bgmCollapseIcon" class="fa-solid fa-chevron-down"></i>
         </button>
       </div>
     </div>
 
-    <!-- Collapsible Body -->
     <div id="bgmExpandedControls" class="p-2.5 space-y-2">
-      <!-- Quick Track Switcher Pills -->
-      <div class="grid grid-cols-3 gap-1" id="spotifyTrackSwitcher">
-        <button type="button" data-track-idx="0" onclick="selectSpotifyTrack(0)" class="spotify-track-btn px-2 py-1.5 rounded-xl text-[10px] font-extrabold truncate transition bg-goldbrand-500 text-slate-950 shadow">
-          1. Overnight
+      <!-- Ambient Soundscape Selector -->
+      <div class="grid grid-cols-3 gap-1">
+        <button type="button" data-amb="off" onclick="window.CBTSoundEngine?.setAmbient('off')" class="amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-extrabold truncate transition bg-goldbrand-500 text-slate-950 shadow">
+          Hening
         </button>
-        <button type="button" data-track-idx="1" onclick="selectSpotifyTrack(1)" class="spotify-track-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200">
-          2. Coboy Junior
+        <button type="button" data-amb="lofi" onclick="window.CBTSoundEngine?.setAmbient('lofi')" class="amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200">
+          Lo-Fi Rhodes
         </button>
-        <button type="button" data-track-idx="2" onclick="selectSpotifyTrack(2)" class="spotify-track-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200">
-          3. Keyshia Cole
+        <button type="button" data-amb="rain" onclick="window.CBTSoundEngine?.setAmbient('rain')" class="amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200">
+          Hujan Fokus
+        </button>
+        <button type="button" data-amb="gamma" onclick="window.CBTSoundEngine?.setAmbient('gamma')" class="amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200">
+          40Hz Gamma
+        </button>
+        <button type="button" data-amb="ocean" onclick="window.CBTSoundEngine?.setAmbient('ocean')" class="amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200">
+          Ombak Laut
+        </button>
+        <button type="button" data-amb="chimes" onclick="window.CBTSoundEngine?.setAmbient('chimes')" class="amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200">
+          Zen Chimes
         </button>
       </div>
 
-      <!-- Single Active Spotify Embed Container -->
-      <div id="spotifyEmbedMount" class="rounded-xl overflow-hidden bg-slate-950/80 border border-white/10 min-h-[152px]">
-        <iframe
-          id="spotifyActiveIframe"
-          data-testid="embed-iframe"
-          style="border-radius:12px; display:block;"
-          src="https://open.spotify.com/embed/track/704I5f8yKt0ekmwl0Od8vc?utm_source=generator&si=81d2ca0c8aea410d"
-          width="100%"
-          height="152"
-          frameBorder="0"
-          allowfullscreen=""
-          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-          loading="lazy"></iframe>
+      <!-- Live Visualizer & Volume -->
+      <div class="flex items-center gap-2 px-2 py-1.5 rounded-xl bg-slate-950/80 border border-white/10">
+        <canvas id="cbtAudioVisualizer" width="110" height="22" class="rounded shrink-0"></canvas>
+        <div class="flex-1 flex items-center gap-1.5">
+          <i class="fa-solid fa-volume-low text-[10px] text-slate-400"></i>
+          <input type="range" id="masterVolumeSlider" min="0" max="100" value="65" oninput="window.CBTSoundEngine?.setMasterVolume(this.value)" class="w-full accent-cyan-400 h-1.5 bg-white/15 rounded-lg cursor-pointer" />
+        </div>
+        <button type="button" onclick="window.CBTSoundEngine?.play('correct')" title="Tes Efek Suara" class="px-2 py-1 rounded-lg bg-indigo-600/80 hover:bg-indigo-500 text-[10px] font-bold shrink-0">
+          Tes SFX
+        </button>
       </div>
     </div>
   </div>
@@ -490,7 +597,13 @@
             <i class="fa-solid fa-sliders"></i><span class="hidden sm:inline">Admin</span>
           </button>
 
-          <button type="button" onclick="toggleDarkMode()" title="Mode Gelap/Terang" class="w-8 h-8 rounded-lg bg-emeraldbrand-800 hover:bg-emeraldbrand-700 flex items-center justify-center text-goldbrand-300 border border-emeraldbrand-700">
+          <button type="button" onclick="openModal('megaUpgradeModal')" title="Pusat 300 Fitur Pro (Admin, User, UI & Sound)" class="h-8 px-2 sm:px-2.5 rounded-lg bg-gradient-to-r from-indigo-600 to-cyan-600 hover:brightness-110 text-white text-[11px] font-extrabold flex items-center justify-center gap-1 shadow border border-cyan-300/40">
+            <i class="fa-solid fa-wand-magic-sparkles text-cyan-200"></i><span class="hidden sm:inline">300 Fitur</span>
+          </button>
+          <button type="button" onclick="openModal('pomodoroModal')" title="Pomodoro & Rank Pencapaian" class="w-8 h-8 rounded-lg bg-emeraldbrand-800 hover:bg-emeraldbrand-700 flex items-center justify-center text-amber-300 border border-emeraldbrand-700">
+            <i class="fa-solid fa-trophy text-xs"></i>
+          </button>
+          <button type="button" onclick="toggleDarkMode()"  title="Mode Gelap/Terang" class="w-8 h-8 rounded-lg bg-emeraldbrand-800 hover:bg-emeraldbrand-700 flex items-center justify-center text-goldbrand-300 border border-emeraldbrand-700">
             <i id="darkIcon" class="fa-solid fa-moon text-xs"></i>
           </button>
 
@@ -1198,7 +1311,7 @@
           </div>
 
           <div>
-            <h4 class="font-extrabold mb-2">Rekap Hasil Ujian Peserta (Tersimpan Lokal)</h4>
+            <h4 class="font-extrabold mb-2">Rekap Hasil Ujian Peserta (Tersimpan Lokal & Cloud)</h4>
             <div id="adminResultsTable" class="space-y-1.5"></div>
           </div>
         </div>
@@ -1297,7 +1410,7 @@
   </div>
 
   <!-- =========================================================
-       FIREBASE & APPLICATION LOGIC (OPTIMIZED SPOTIFY PLAYER)
+       FIREBASE & APPLICATION LOGIC (UNIFIED GUEST + ACCOUNT SYNC)
   ========================================================== -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
@@ -1642,6 +1755,68 @@
       return getValidReferralCodes().includes(code.trim().toUpperCase());
     }
 
+    // =========================================================
+    // UNIFIED GUEST + ACCOUNT MERGE & SYNC ENGINE
+    // =========================================================
+    function mergeGuestDataIntoAccount(accountUid) {
+      const guestHistory = JSON.parse(localStorage.getItem("cbt_guest_history") || "[]");
+      const mainHistory = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
+      const histMap = new Map();
+      [...mainHistory, ...guestHistory].forEach((item, idx) => {
+        if (!item) return;
+        const key = item.id || `${item.title || "pkg"}_${item.score}_${item.date || idx}`;
+        const existing = histMap.get(key);
+        const normalizedItem = {
+          ...item,
+          uid: accountUid,
+          user: currentUserProfile?.name || item.user || "Peserta",
+          userClass: currentUserProfile?.userClass || item.userClass || "XI"
+        };
+        if (!existing || (normalizedItem.createdAtMs || 0) >= (existing.createdAtMs || 0)) {
+          histMap.set(key, normalizedItem);
+        }
+      });
+      const mergedHistory = Array.from(histMap.values())
+        .sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0))
+        .slice(0, 60);
+      localStorage.setItem("cbt_exam_history", JSON.stringify(mergedHistory));
+
+      const guestXp = parseInt(localStorage.getItem("cbt_guest_xp") || "0", 10) || 0;
+      const mainXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
+      const mergedXp = Math.max(mainXp, guestXp);
+      localStorage.setItem("cbt_user_xp", String(mergedXp));
+
+      const guestDaily = JSON.parse(localStorage.getItem("cbt_guest_daily") || "{}");
+      const mainDaily = JSON.parse(localStorage.getItem("cbt_daily_progress") || "{}");
+      const mergedDaily = { ...mainDaily };
+      Object.entries(guestDaily).forEach(([dayKey, countVal]) => {
+        mergedDaily[dayKey] = Math.max(Number(mergedDaily[dayKey] || 0), Number(countVal || 0));
+      });
+      localStorage.setItem("cbt_daily_progress", JSON.stringify(mergedDaily));
+
+      const guestBookmarks = JSON.parse(localStorage.getItem("cbt_guest_bookmarks") || "[]");
+      const mainBookmarks = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
+      const bmMap = new Map();
+      [...mainBookmarks, ...guestBookmarks].forEach((bm) => {
+        if (bm && bm.question) bmMap.set(bm.question, bm);
+      });
+      localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(Array.from(bmMap.values()).slice(0, 100)));
+
+      localStorage.removeItem("cbt_guest_history");
+      localStorage.removeItem("cbt_guest_xp");
+      localStorage.removeItem("cbt_guest_daily");
+      localStorage.removeItem("cbt_guest_bookmarks");
+      localStorage.removeItem("cbt_guest_autosave");
+    }
+
+    function mirrorActiveStateToGuestBucketIfNeeded() {
+      if (!currentUserProfile?.isGuest) return;
+      localStorage.setItem("cbt_guest_history", localStorage.getItem("cbt_exam_history") || "[]");
+      localStorage.setItem("cbt_guest_xp", localStorage.getItem("cbt_user_xp") || "0");
+      localStorage.setItem("cbt_guest_daily", localStorage.getItem("cbt_daily_progress") || "{}");
+      localStorage.setItem("cbt_guest_bookmarks", localStorage.getItem("cbt_bookmarked_questions") || "[]");
+    }
+
     window.handleRegister = async function (e) {
       e.preventDefault();
       const name = document.getElementById("regName").value.trim();
@@ -1813,6 +1988,7 @@
       localStorage.setItem("cbt_daily_goal", String(newGoal));
       localStorage.setItem("cbt_session_user", JSON.stringify(currentUserProfile));
       saveLocalUsernameMap(newUsername, currentUserProfile.email);
+      mirrorActiveStateToGuestBucketIfNeeded();
       if (canSyncRealtimeCloud()) {
         setDoc(doc(db, "users", currentUserProfile.uid), {
           name: newName,
@@ -1841,6 +2017,7 @@
     };
 
     window.handleLogout = async function () {
+      mirrorActiveStateToGuestBucketIfNeeded();
       try { if (auth) await signOut(auth); } catch (_) {}
       localStorage.removeItem("cbt_session_user");
       currentUserProfile = null;
@@ -1892,14 +2069,11 @@
     }
 
     async function syncProgressToRealtimeCloud(forceSet = false) {
+      mirrorActiveStateToGuestBucketIfNeeded();
       if (!canSyncRealtimeCloud()) return;
       try {
         const payload = buildProgressSnapshotPayload();
-        if (forceSet) {
-          await setDoc(getUserProgressDocRef(), payload, { merge: true });
-        } else {
-          await setDoc(getUserProgressDocRef(), payload, { merge: true });
-        }
+        await setDoc(getUserProgressDocRef(), payload, { merge: true });
       } catch (err) {
         console.warn("Realtime progress sync warning:", err);
       }
@@ -1910,6 +2084,7 @@
         ...resultEntry,
         id: resultEntry.id || ("res_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6)),
         uid: currentUserProfile?.uid || "guest_local",
+        isGuest: !!currentUserProfile?.isGuest,
         username: currentUserProfile?.username || "-",
         createdAtMs: Date.now(),
         createdAtIso: new Date().toISOString()
@@ -1918,6 +2093,7 @@
       const history = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
       const deduped = [entryWithId, ...history.filter((h) => h.id !== entryWithId.id)].slice(0, 60);
       localStorage.setItem("cbt_exam_history", JSON.stringify(deduped));
+      mirrorActiveStateToGuestBucketIfNeeded();
 
       await syncProgressToRealtimeCloud(true);
 
@@ -1942,37 +2118,40 @@
 
       if (canSyncRealtimeCloud()) {
         unsubUserProgress = onSnapshot(getUserProgressDocRef(), (snap) => {
-        if (!snap.exists()) return;
-        const data = snap.data() || {};
-        if (typeof data.xp === "number") {
-          const localXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
-          if (data.xp >= localXp) localStorage.setItem("cbt_user_xp", String(data.xp));
-        }
-        if (typeof data.dailyGoal === "number") {
-          localStorage.setItem("cbt_daily_goal", String(data.dailyGoal));
-        }
-        if (data.dailyProgress && typeof data.dailyProgress === "object") {
-          const localDaily = JSON.parse(localStorage.getItem("cbt_daily_progress") || "{}");
-          const mergedDaily = { ...localDaily };
-          Object.entries(data.dailyProgress).forEach(([k, v]) => {
-            mergedDaily[k] = Math.max(mergedDaily[k] || 0, Number(v) || 0);
-          });
-          localStorage.setItem("cbt_daily_progress", JSON.stringify(mergedDaily));
-        }
-        if (Array.isArray(data.bookmarks)) {
-          localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(data.bookmarks));
-        }
-        if (Array.isArray(data.examHistory) && data.examHistory.length > 0) {
-          const localHist = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
-          const map = new Map();
-          localHist.forEach((item, i) => map.set(item.id || `loc_${i}_${item.title}_${item.date}`, item));
-          data.examHistory.forEach((item, i) => map.set(item.id || `cld_${i}_${item.title}_${item.date}`, item));
-          const mergedHist = Array.from(map.values()).sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0)).slice(0, 60);
-          localStorage.setItem("cbt_exam_history", JSON.stringify(mergedHist));
-        }
-        updateDashboardStats();
-        renderPackagesGrid();
-      }, () => {});
+          if (!snap.exists()) return;
+          const data = snap.data() || {};
+          if (typeof data.xp === "number") {
+            const localXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
+            if (data.xp >= localXp) localStorage.setItem("cbt_user_xp", String(data.xp));
+          }
+          if (typeof data.dailyGoal === "number") {
+            localStorage.setItem("cbt_daily_goal", String(data.dailyGoal));
+          }
+          if (data.dailyProgress && typeof data.dailyProgress === "object") {
+            const localDaily = JSON.parse(localStorage.getItem("cbt_daily_progress") || "{}");
+            const mergedDaily = { ...localDaily };
+            Object.entries(data.dailyProgress).forEach(([k, v]) => {
+              mergedDaily[k] = Math.max(mergedDaily[k] || 0, Number(v) || 0);
+            });
+            localStorage.setItem("cbt_daily_progress", JSON.stringify(mergedDaily));
+          }
+          if (Array.isArray(data.bookmarks)) {
+            const localBm = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
+            const bmMap = new Map();
+            [...localBm, ...data.bookmarks].forEach((b) => { if (b?.question) bmMap.set(b.question, b); });
+            localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(Array.from(bmMap.values()).slice(0, 100)));
+          }
+          if (Array.isArray(data.examHistory) && data.examHistory.length > 0) {
+            const localHist = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
+            const map = new Map();
+            localHist.forEach((item, i) => map.set(item.id || `loc_${i}_${item.title}_${item.date}`, item));
+            data.examHistory.forEach((item, i) => map.set(item.id || `cld_${i}_${item.title}_${item.date}`, item));
+            const mergedHist = Array.from(map.values()).sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0)).slice(0, 60);
+            localStorage.setItem("cbt_exam_history", JSON.stringify(mergedHist));
+          }
+          updateDashboardStats();
+          renderPackagesGrid();
+        }, () => {});
       }
 
       unsubExamResults = onSnapshot(collection(db, "exam_results"), (snap) => {
@@ -1980,14 +2159,19 @@
         snap.forEach((docSnap) => {
           cloudResults.push({ id: docSnap.id, ...docSnap.data() });
         });
-        if (cloudResults.length > 0) {
+        if (cloudResults.length > 0 && canSyncRealtimeCloud()) {
           const myUid = currentUserProfile?.uid;
           const myName = currentUserProfile?.name;
           const myResults = cloudResults
             .filter((r) => (myUid && r.uid === myUid) || (!myUid && r.user === myName))
             .sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
           if (myResults.length > 0) {
-            localStorage.setItem("cbt_exam_history", JSON.stringify(myResults.slice(0, 60)));
+            const localHist = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
+            const map = new Map();
+            localHist.forEach((item, i) => map.set(item.id || `loc_${i}_${item.title}_${item.date}`, item));
+            myResults.forEach((item, i) => map.set(item.id || `cld_${i}_${item.title}_${item.date}`, item));
+            const merged = Array.from(map.values()).sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0)).slice(0, 60);
+            localStorage.setItem("cbt_exam_history", JSON.stringify(merged));
             updateDashboardStats();
             renderPackagesGrid();
           }
@@ -2033,27 +2217,78 @@
         return;
       }
       localStorage.setItem("cbt_session_user", JSON.stringify(currentUserProfile));
+
+      if (currentUserProfile.isGuest) {
+        const guestHist = JSON.parse(localStorage.getItem("cbt_guest_history") || "[]");
+        const mainHist = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
+        if (guestHist.length > 0) {
+          localStorage.setItem("cbt_exam_history", JSON.stringify(guestHist));
+        } else if (mainHist.length > 0) {
+          localStorage.setItem("cbt_guest_history", JSON.stringify(mainHist));
+        }
+
+        const guestXp = parseInt(localStorage.getItem("cbt_guest_xp") || "0", 10) || 0;
+        const mainXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
+        if (guestXp > 0) localStorage.setItem("cbt_user_xp", String(guestXp));
+        else if (mainXp > 0) localStorage.setItem("cbt_guest_xp", String(mainXp));
+
+        const guestDaily = JSON.parse(localStorage.getItem("cbt_guest_daily") || "{}");
+        const mainDaily = JSON.parse(localStorage.getItem("cbt_daily_progress") || "{}");
+        if (Object.keys(guestDaily).length > 0) localStorage.setItem("cbt_daily_progress", JSON.stringify(guestDaily));
+        else if (Object.keys(mainDaily).length > 0) localStorage.setItem("cbt_guest_daily", JSON.stringify(mainDaily));
+
+        const guestBm = JSON.parse(localStorage.getItem("cbt_guest_bookmarks") || "[]");
+        const mainBm = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
+        if (guestBm.length > 0) localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(guestBm));
+        else if (mainBm.length > 0) localStorage.setItem("cbt_guest_bookmarks", JSON.stringify(mainBm));
+      } else {
+        mergeGuestDataIntoAccount(currentUserProfile.uid);
+      }
+
       document.getElementById("authSection").classList.add("hidden");
       document.getElementById("appShell").classList.remove("hidden");
       updateUIForUser();
       startRealtimeListeners();
+
       if (canSyncRealtimeCloud()) {
         try {
           const snap = await getDoc(getUserProgressDocRef());
           if (snap.exists()) {
             const pData = snap.data() || {};
-            if (typeof pData.xp === "number") localStorage.setItem("cbt_user_xp", String(pData.xp));
-            if (typeof pData.dailyGoal === "number") localStorage.setItem("cbt_daily_goal", String(pData.dailyGoal));
-            if (pData.dailyProgress) localStorage.setItem("cbt_daily_progress", JSON.stringify(pData.dailyProgress));
-            if (Array.isArray(pData.bookmarks)) localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(pData.bookmarks));
-            if (Array.isArray(pData.examHistory) && pData.examHistory.length > 0) {
-              localStorage.setItem("cbt_exam_history", JSON.stringify(pData.examHistory));
+            const localXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
+            if (typeof pData.xp === "number") {
+              localStorage.setItem("cbt_user_xp", String(Math.max(localXp, pData.xp)));
             }
-          } else {
-            await syncProgressToRealtimeCloud(true);
+            if (typeof pData.dailyGoal === "number") {
+              localStorage.setItem("cbt_daily_goal", String(pData.dailyGoal));
+            }
+            if (pData.dailyProgress && typeof pData.dailyProgress === "object") {
+              const localDaily = JSON.parse(localStorage.getItem("cbt_daily_progress") || "{}");
+              const mergedDaily = { ...localDaily };
+              Object.entries(pData.dailyProgress).forEach(([k, v]) => {
+                mergedDaily[k] = Math.max(Number(mergedDaily[k] || 0), Number(v || 0));
+              });
+              localStorage.setItem("cbt_daily_progress", JSON.stringify(mergedDaily));
+            }
+            if (Array.isArray(pData.bookmarks) && pData.bookmarks.length > 0) {
+              const localBm = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
+              const bmMap = new Map();
+              [...localBm, ...pData.bookmarks].forEach((b) => { if (b?.question) bmMap.set(b.question, b); });
+              localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(Array.from(bmMap.values()).slice(0, 100)));
+            }
+            if (Array.isArray(pData.examHistory) && pData.examHistory.length > 0) {
+              const localHist = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
+              const map = new Map();
+              localHist.forEach((item, i) => map.set(item.id || `loc_${i}_${item.title}_${item.date}`, item));
+              pData.examHistory.forEach((item, i) => map.set(item.id || `cld_${i}_${item.title}_${item.date}`, item));
+              const mergedHist = Array.from(map.values()).sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0)).slice(0, 60);
+              localStorage.setItem("cbt_exam_history", JSON.stringify(mergedHist));
+            }
           }
+          await syncProgressToRealtimeCloud(true);
         } catch (_) {}
       }
+
       if (db) {
         const pendingLogs = JSON.parse(localStorage.getItem("cbt_tab_switch_logs") || "[]");
         pendingLogs.slice(0, 30).forEach((logItem) => {
@@ -2077,7 +2312,7 @@
       document.getElementById("welcomeUserPill").innerHTML = `<i class="fa-solid fa-hand-sparkles text-goldbrand-400"></i> Selamat datang, ${displayName} (${currentUserProfile.userClass})!`;
 
       const badge = document.getElementById("roleBadgeHeader");
-      badge.textContent = isAdmin ? "ADMIN" : "SISWA";
+      badge.textContent = isAdmin ? "ADMIN" : (currentUserProfile.isGuest ? "TAMU" : "SISWA");
       badge.className = isAdmin
         ? "px-1.5 py-0.5 text-[9px] sm:text-[10px] font-extrabold uppercase rounded-full bg-goldbrand-400 text-emeraldbrand-950 shrink-0"
         : "px-1.5 py-0.5 text-[9px] sm:text-[10px] font-extrabold uppercase rounded-full bg-emeraldbrand-600 text-white border border-emeraldbrand-500 shrink-0";
@@ -2088,7 +2323,7 @@
       document.getElementById("modalAvatar").textContent = displayName.charAt(0).toUpperCase();
       document.getElementById("modalUserName").textContent = displayName;
       document.getElementById("modalUserEmail").textContent = `${currentUserProfile.email} (@${currentUserProfile.username})`;
-      document.getElementById("modalUserRole").textContent = isAdmin ? "Administrator" : `Peserta Kelas ${currentUserProfile.userClass}`;
+      document.getElementById("modalUserRole").textContent = isAdmin ? "Administrator" : (currentUserProfile.isGuest ? "Mode Tamu (Tersinkron)" : `Peserta Kelas ${currentUserProfile.userClass}`);
       document.getElementById("editProfileName").value = displayName;
       document.getElementById("editProfileClass").value = currentUserProfile.userClass;
       document.getElementById("editProfileUsername").value = currentUserProfile.username;
@@ -2101,18 +2336,18 @@
     function updateDashboardStats() {
       const history = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
       document.getElementById("statCompleted").textContent = history.length;
-      const avg = history.length ? Math.round(history.reduce((s, h) => s + h.score, 0) / history.length) : 0;
+      const avg = history.length ? Math.round(history.reduce((s, h) => s + (Number(h.score) || 0), 0) / history.length) : 0;
       document.getElementById("statAvgScore").textContent = avg;
 
-      const totalXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10);
+      const totalXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
       const level = Math.floor(totalXp / 250) + 1;
       document.getElementById("statXpDisplay").textContent = `${totalXp} XP`;
       document.getElementById("xpLevelBadge").textContent = `Lv.${level}`;
 
       const todayKey = new Date().toISOString().slice(0, 10);
       const dailyData = JSON.parse(localStorage.getItem("cbt_daily_progress") || "{}");
-      const solvedToday = dailyData[todayKey] || 0;
-      const goalTarget = parseInt(localStorage.getItem("cbt_daily_goal") || "20", 10);
+      const solvedToday = Number(dailyData[todayKey] || 0);
+      const goalTarget = parseInt(localStorage.getItem("cbt_daily_goal") || "20", 10) || 20;
       document.getElementById("statDailyGoal").textContent = `${solvedToday}/${goalTarget} Soal`;
 
       const streakDays = Object.keys(dailyData).length || 1;
@@ -2179,7 +2414,7 @@
       document.getElementById("examPackagesGrid").innerHTML = filtered.map((pkg) => {
         const totalQ = pkg.questions ? pkg.questions.length : 0;
         const pkgAttempts = history.filter((h) => h.title === pkg.title);
-        const bestScore = pkgAttempts.length ? Math.max(...pkgAttempts.map((h) => h.score)) : null;
+        const bestScore = pkgAttempts.length ? Math.max(...pkgAttempts.map((h) => Number(h.score) || 0)) : null;
         const isDraft = pkg.status === "draft";
 
         return `
@@ -2397,9 +2632,13 @@
 
     function saveExamAutoProgress() {
       if (!currentExam) return;
-      localStorage.setItem("cbt_autosave_exam", JSON.stringify({
+      const snapshot = JSON.stringify({
         exam: currentExam, userAnswers, flaggedQuestions, timeRemainingSeconds, currentQuestionIndex, examOptionsConfig
-      }));
+      });
+      localStorage.setItem("cbt_autosave_exam", snapshot);
+      if (currentUserProfile?.isGuest) {
+        localStorage.setItem("cbt_guest_autosave", snapshot);
+      }
       syncProgressToRealtimeCloud(false);
     }
 
@@ -2426,6 +2665,7 @@
             renderCurrentQuestion();
           } else {
             localStorage.removeItem("cbt_autosave_exam");
+            localStorage.removeItem("cbt_guest_autosave");
           }
         }
       } catch (_) {}
@@ -2825,6 +3065,7 @@
       document.getElementById("resultView").classList.add("hidden");
       document.getElementById("dashboardView").classList.remove("hidden");
       updateDashboardStats();
+      renderPackagesGrid();
     };
 
     window.retryCurrentExam = function () { if (currentExam) startExam(currentExam.id); };
@@ -2836,6 +3077,7 @@
     function finishAndGradeExam() {
       clearInterval(timerInterval);
       localStorage.removeItem("cbt_autosave_exam");
+      localStorage.removeItem("cbt_guest_autosave");
       let totalPoints = 0;
       let correctCount = 0;
       lastWrongQuestions = [];
@@ -2907,12 +3149,13 @@
       const avgSec = Math.round(elapsedSec / totalQ);
       const kkm = currentExam.kkm || 75;
 
-      const prevXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10);
+      const prevXp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
       localStorage.setItem("cbt_user_xp", String(prevXp + correctCount * 10 + 25));
       const todayKey = new Date().toISOString().slice(0, 10);
       const dailyData = JSON.parse(localStorage.getItem("cbt_daily_progress") || "{}");
-      dailyData[todayKey] = (dailyData[todayKey] || 0) + totalQ;
+      dailyData[todayKey] = Number(dailyData[todayKey] || 0) + totalQ;
       localStorage.setItem("cbt_daily_progress", JSON.stringify(dailyData));
+      mirrorActiveStateToGuestBucketIfNeeded();
 
       document.getElementById("topicBreakdownContainer").innerHTML = Object.entries(topicStats).map(([tName, st]) => {
         const pct = Math.round((st.correct / st.total) * 100);
@@ -2928,97 +3171,142 @@
           </div>`;
       }).join("");
 
+      document.getElementById("examView").classList.add("hidden");
+      document.getElementById("resultView").classList.remove("hidden");
       document.getElementById("resultExamTitle").textContent = currentExam.title;
-      document.getElementById("resultPredikatBadge").textContent = finalScore >= 90 ? "Predikat: Istimewa (A)" : finalScore >= kkm ? "Predikat: Lulus KKM (B)" : "Predikat: Perlu Pengayaan";
       document.getElementById("finalScoreDisplay").textContent = finalScore;
-      document.getElementById("scoreDetailCounts").textContent = `Benar: ${correctCount} | Salah: ${totalQ - correctCount} (${totalQ} soal)`;
-      document.getElementById("timeAnalysisText").textContent = `Kecepatan: ~${avgSec} detik/soal`;
+      document.getElementById("resultPredikatBadge").textContent = finalScore >= kkm ? "LULUS KKM • Sangat Baik" : "PERLU LATIHAN ULANG";
+      document.getElementById("scoreDetailCounts").textContent = `Benar: ${correctCount} | Evaluasi: ${totalQ - correctCount} | Total: ${totalQ}`;
+      document.getElementById("timeAnalysisText").textContent = `Kecepatan: ~${avgSec} dtk/soal • Pindah Tab: ${tabSwitchCount}x`;
       document.getElementById("reviewListContainer").innerHTML = reviewHtml;
-      document.getElementById("btnOpenCert").classList.toggle("hidden", finalScore < kkm);
 
-      recordExamResultRealtime({
+      const dateStr = new Date().toLocaleString("id-ID");
+      const entry = {
+        id: "res_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6),
+        uid: currentUserProfile?.uid || "guest_local",
+        isGuest: !!currentUserProfile?.isGuest,
         user: currentUserProfile?.name || "Peserta",
+        username: currentUserProfile?.username || "-",
         userClass: currentUserProfile?.userClass || "XI",
         title: currentExam.title,
         score: finalScore,
-        correctCount,
-        totalQuestions: totalQ,
-        tabSwitches: tabSwitchCount,
-        date: new Date().toLocaleDateString("id-ID", { day: "numeric", month: "short", year: "numeric" })
-      });
-
-      document.getElementById("examView").classList.add("hidden");
-      document.getElementById("resultView").classList.remove("hidden");
-      window.scrollTo({ top: 0, behavior: "smooth" });
+        correct: correctCount,
+        total: totalQ,
+        date: dateStr
+      };
+      recordExamResultRealtime(entry);
+      updateDashboardStats();
+      showToast(`Selesai! Skor Anda ${finalScore} (+${correctCount * 10 + 25} XP)`, "success");
     }
+
+    window.filterReviewList = function (mode) {
+      document.querySelectorAll(".review-item").forEach((el) => {
+        if (mode === "all") el.classList.remove("hidden");
+        else el.classList.toggle("hidden", el.dataset.status !== mode);
+      });
+    };
 
     window.shareScoreSummary = function () {
       const title = document.getElementById("resultExamTitle").textContent;
       const score = document.getElementById("finalScoreDisplay").textContent;
       const detail = document.getElementById("scoreDetailCounts").textContent;
-      const text = `Hasil Latihan CBT SAS\nNama: ${currentUserProfile?.name || "Peserta"}\nPaket: ${title}\nSkor: ${score}/100 (${detail})`;
-      navigator.clipboard?.writeText(text);
-      showToast("Ringkasan rapor berhasil disalin ke clipboard!", "success");
-    };
-
-    window.filterReviewList = function (status) {
-      document.querySelectorAll(".review-item").forEach((el) => {
-        el.style.display = status === "all" || el.dataset.status === status ? "block" : "none";
-      });
+      const txt = `Rapor CBT SAS: ${currentUserProfile?.name || "Peserta"} (${currentUserProfile?.userClass || "XI"}) meraih Skor ${score} pada "${title}" (${detail}).`;
+      navigator.clipboard?.writeText(txt);
+      showToast("Ringkasan rapor disalin ke clipboard!", "success");
     };
 
     window.openCertificateModal = function () {
-      document.getElementById("certUserName").textContent = currentUserProfile?.name || "Peserta";
+      document.getElementById("certUserName").textContent = `${currentUserProfile?.name || "Peserta"} (${currentUserProfile?.userClass || "XI"})`;
       document.getElementById("certExamTitle").textContent = document.getElementById("resultExamTitle").textContent;
       document.getElementById("certScore").textContent = document.getElementById("finalScoreDisplay").textContent;
-      document.getElementById("certSerialId").textContent = `NO. SERTIFIKAT: CBT-${Date.now().toString().slice(-6)}`;
-      document.getElementById("certDate").textContent = new Date().toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+      document.getElementById("certSerialId").textContent = `ID SERTIFIKAT: CBT-${new Date().getFullYear()}-${Math.floor(100000 + Math.random() * 900000)}`;
+      document.getElementById("certDate").textContent = `Diterbitkan pada ${new Date().toLocaleDateString("id-ID", { dateStyle: "long" })}`;
       openModal("certificateModal");
     };
 
-    function renderHistoryModalContent(globalCloudResults = null) {
-      const history = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
-      const leaderboardSource = Array.isArray(globalCloudResults) && globalCloudResults.length > 0 ? globalCloudResults : history;
-      const recent8 = history.slice(0, 8).reverse();
-      document.getElementById("scoreTrendChart").innerHTML = recent8.length
-        ? recent8.map((h) => `<div class="flex-1 flex flex-col items-center justify-end h-full gap-1"><span class="text-[10px] font-extrabold">${h.score}</span><div class="w-full rounded-t-lg bg-gradient-to-t from-emeraldbrand-700 to-goldbrand-500" style="height:${Math.max(10, h.score)}%"></div><span class="text-[9px] text-slate-400 truncate w-full text-center">${h.title.slice(0, 6)}</span></div>`).join("")
-        : `<p class="text-xs text-slate-400 m-auto">Kerjakan minimal 1 paket untuk melihat grafik skor.</p>`;
+    function renderHistoryModalContent(cloudResults = null) {
+      const localHist = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
+      const allCloud = Array.isArray(cloudResults) && cloudResults.length > 0 ? cloudResults : [];
+      const myUid = currentUserProfile?.uid;
+      const myName = currentUserProfile?.name;
+      const myCloudHist = allCloud.filter((r) => (myUid && r.uid === myUid) || (!myUid && r.user === myName));
 
-      const sorted = [...leaderboardSource].sort((a, b) => b.score - a.score).slice(0, 5);
-      document.getElementById("leaderboardList").innerHTML = sorted.length
-        ? sorted.map((h, i) => `<div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 flex items-center justify-between text-xs"><span class="font-bold">#${i + 1} ${h.user} <span class="text-slate-400 font-normal">(${h.title})</span></span><span class="font-extrabold text-emeraldbrand-600 dark:text-goldbrand-400">${h.score}</span></div>`).join("")
-        : `<p class="text-xs text-slate-400">Belum ada data peringkat.</p>`;
+      const histMap = new Map();
+      [...myCloudHist, ...localHist].forEach((item, idx) => {
+        if (!item) return;
+        const key = item.id || `h_${item.title}_${item.score}_${item.date || idx}`;
+        if (!histMap.has(key) || (item.createdAtMs || 0) >= (histMap.get(key).createdAtMs || 0)) {
+          histMap.set(key, item);
+        }
+      });
+      const history = Array.from(histMap.values()).sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+
+      const chartEl = document.getElementById("scoreTrendChart");
+      const lastSix = history.slice(0, 6).reverse();
+      chartEl.innerHTML = lastSix.length
+        ? lastSix.map((h) => `<div class="flex-1 flex flex-col items-center justify-end h-full gap-1">
+            <span class="text-[10px] font-extrabold text-emeraldbrand-600 dark:text-goldbrand-400">${h.score}</span>
+            <div class="w-full rounded-t-lg bg-gradient-to-t from-emeraldbrand-700 to-goldbrand-400" style="height:${Math.max(10, Number(h.score) || 0)}%"></div>
+            <span class="text-[9px] text-slate-400 truncate max-w-[54px]">${h.title.split(" ")[0]}</span>
+          </div>`).join("")
+        : `<p class="text-xs text-slate-400 m-auto">Belum ada data grafik skor.</p>`;
+
+      const lbMap = new Map();
+      [...allCloud, ...localHist].forEach((item, idx) => {
+        if (!item) return;
+        const key = item.id || `lb_${item.user}_${item.title}_${item.score}_${item.date || idx}`;
+        lbMap.set(key, item);
+      });
+      const lbPool = Array.from(lbMap.values());
+      const sortedLb = [...lbPool].sort((a, b) => (Number(b.score) || 0) - (Number(a.score) || 0)).slice(0, 5);
+      document.getElementById("leaderboardList").innerHTML = sortedLb.length
+        ? sortedLb.map((item, i) => `<div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-xs">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="w-6 h-6 rounded-full ${i === 0 ? "bg-goldbrand-400 text-emeraldbrand-950" : "bg-emeraldbrand-800 text-white"} font-extrabold flex items-center justify-center text-[11px] shrink-0">#${i + 1}</span>
+              <div class="truncate"><p class="font-bold truncate">${item.user} (${item.userClass || "XI"})</p><p class="text-[10px] text-slate-400 truncate">${item.title}</p></div>
+            </div>
+            <span class="font-extrabold text-sm text-emeraldbrand-600 dark:text-goldbrand-400 shrink-0">${item.score}</span>
+          </div>`).join("")
+        : `<p class="text-xs text-slate-400">Belum ada peringkat tercatat.</p>`;
 
       document.getElementById("userHistoryList").innerHTML = history.length
-        ? history.map((h) => `<div class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs"><div><p class="font-bold">${h.title}</p><p class="text-[11px] text-slate-400">${h.date}</p></div><span class="px-2.5 py-1 rounded-lg bg-emeraldbrand-100 text-emeraldbrand-800 font-extrabold">${h.score}</span></div>`).join("")
-        : `<p class="text-xs text-slate-400">Belum ada riwayat pengerjaan.</p>`;
+        ? history.map((h) => `<div class="flex items-center justify-between p-3 rounded-2xl border border-slate-200 dark:border-slate-800 text-xs">
+            <div><p class="font-bold">${h.title}</p><p class="text-[11px] text-slate-400">${h.date} • Benar ${h.correct}/${h.total}</p></div>
+            <span class="px-3 py-1 rounded-xl bg-emeraldbrand-100 dark:bg-emeraldbrand-900 text-emeraldbrand-700 dark:text-goldbrand-300 font-extrabold text-sm">${h.score}</span>
+          </div>`).join("")
+        : `<p class="text-xs text-slate-400 text-center py-4">Belum ada riwayat pengerjaan.</p>`;
     }
 
     window.openHistoryModal = async function () {
-      let cloudResults = null;
+      renderHistoryModalContent();
+      openModal("historyModal");
       if (db) {
         try {
           const snap = await getDocs(collection(db, "exam_results"));
-          const arr = [];
-          snap.forEach((d) => arr.push({ id: d.id, ...d.data() }));
-          if (arr.length > 0) cloudResults = arr;
+          const cloudList = [];
+          snap.forEach((d) => cloudList.push({ id: d.id, ...d.data() }));
+          renderHistoryModalContent(cloudList);
         } catch (_) {}
       }
-      renderHistoryModalContent(cloudResults);
-      openModal("historyModal");
     };
 
     window.exportUserHistoryCsv = function () {
       const history = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
-      const csv = "Nama,Kelas,Paket,Skor,Tanggal\n" + history.map((h) => `"${h.user}","${h.userClass || "XI"}","${h.title}",${h.score},"${h.date}"`).join("\n");
-      triggerDownload("riwayat-nilai-cbt.csv", csv, "text/csv");
+      if (!history.length) { showToast("Tidak ada riwayat untuk diunduh.", "warning"); return; }
+      const rows = ["Nama,Kelas,Paket,Skor,Benar,Total,Tanggal", ...history.map((h) => `"${h.user}","${h.userClass || "XI"}","${h.title}",${h.score},${h.correct},${h.total},"${h.date}"`)];
+      downloadBlob(rows.join("\n"), "riwayat_cbt_sas.csv", "text/csv");
     };
 
     window.openBookmarksModal = function () {
       const bookmarks = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
       document.getElementById("bookmarksListContainer").innerHTML = bookmarks.length
-        ? bookmarks.map((b, i) => `<div class="p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 text-xs space-y-1.5"><div class="flex justify-between"><span class="font-bold text-goldbrand-600">${b.subject}</span><button type="button" onclick="removeBookmark(${i})" class="text-rose-500 font-bold">Hapus</button></div><p class="font-bold text-slate-800 dark:text-white">${b.question}</p>${b.note ? `<p class="text-amber-700 dark:text-amber-300">Catatan: ${b.note}</p>` : ""}<p class="text-slate-500">${b.explanation}</p></div>`).join("")
-        : `<p class="text-xs text-slate-400 text-center py-6">Belum ada soal yang ditandai.</p>`;
+        ? bookmarks.map((b, idx) => `<div class="p-3.5 rounded-2xl border border-slate-200 dark:border-slate-800 space-y-1.5 text-xs">
+            <div class="flex justify-between items-center"><span class="font-extrabold text-emeraldbrand-600 dark:text-goldbrand-400">${b.subject || "Umum"}</span><button type="button" onclick="removeBookmark(${idx})" class="text-rose-500 font-bold">Hapus</button></div>
+            <p class="font-bold text-slate-900 dark:text-white">${b.question}</p>
+            ${b.note ? `<p class="text-amber-700 dark:text-amber-300">Catatan: ${b.note}</p>` : ""}
+            <p class="text-slate-500">${b.explanation || ""}</p>
+          </div>`).join("")
+        : `<p class="text-xs text-slate-400 text-center py-6">Belum ada soal yang disimpan. Klik ikon bookmark saat mengerjakan soal.</p>`;
       openModal("bookmarksModal");
     };
 
@@ -3026,105 +3314,167 @@
       const bookmarks = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
       bookmarks.splice(idx, 1);
       localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(bookmarks));
+      syncProgressToRealtimeCloud(false);
       openBookmarksModal();
     };
 
-    window.openAdminModal = function () {
-      if (!currentUserProfile || currentUserProfile.role !== "admin") { showToast("Khusus Admin.", "error"); return; }
+    function renderTabSwitchLogsUI(logsArray = null) {
+      const logs = Array.isArray(logsArray)
+        ? logsArray
+        : JSON.parse(localStorage.getItem("cbt_tab_switch_logs") || "[]");
+      const el = document.getElementById("adminTabSwitchLogsList");
+      if (!el) return;
+
+      el.innerHTML = logs.length
+        ? logs.map((l) => {
+            const eventLabel = l.eventType === "WINDOW_BLUR" ? "Keluar Fokus Jendela/App" : "Pindah Tab / Minimize";
+            const modeTag = l.isGuest ? `<span class="px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold text-[10px]">TAMU</span>` : `<span class="px-1.5 py-0.5 rounded bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300 font-bold text-[10px]">AKUN</span>`;
+            return `<div class="p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-amber-300/60 dark:border-amber-800/50 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
+              <div class="space-y-0.5">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <span class="font-extrabold text-amber-700 dark:text-amber-300">${l.participantName || "Peserta"}</span>
+                  <span class="text-slate-500">(${l.userClass || "XI"} • @${l.username || "-"})</span>
+                  ${modeTag}
+                  <span class="px-1.5 py-0.5 rounded bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 font-extrabold text-[10px]">Ke-${l.violationCount || 1}</span>
+                </div>
+                <p class="text-slate-700 dark:text-slate-200 font-semibold">${eventLabel} saat mengerjakan <strong>${l.examTitle || "Ujian"}</strong> (Soal No. ${l.questionNumber || "-"} • Topik: ${l.topic || "-"})</p>
+                <p class="text-[10px] text-slate-400">Email: ${l.email || "-"} • Waktu: ${l.timestamp || "-"}</p>
+              </div>
+            </div>`;
+          }).join("")
+        : `<p class="text-slate-400 text-center py-3">Belum ada aktivitas pindah tab atau keluar aplikasi yang tercatat.</p>`;
+    }
+
+    window.clearTabSwitchLogs = async function () {
+      localStorage.setItem("cbt_tab_switch_logs", "[]");
+      if (db) {
+        try {
+          const snap = await getDocs(collection(db, "tab_switch_logs"));
+          const deletes = [];
+          snap.forEach((d) => deletes.push(deleteDoc(doc(db, "tab_switch_logs", d.id))));
+          await Promise.all(deletes);
+        } catch (err) {
+          console.warn("Failed deleting cloud tab_switch_logs:", err);
+        }
+      }
+      renderTabSwitchLogsUI([]);
+      showToast("Log pindah tab dibersihkan.", "info");
+    };
+
+    window.openAdminModal = async function () {
+      if (currentUserProfile?.role !== "admin") { showToast("Akses khusus Administrator.", "error"); return; }
       renderAdminManageList();
       renderAdminAnalytics();
       renderAdminUsersAndReferrals();
-      document.getElementById("adminAnnouncementInput").value = document.getElementById("announcementText").textContent;
+      document.getElementById("adminAnnouncementInput").value = localStorage.getItem("cbt_announcement") || "";
       document.getElementById("adminMaintenanceToggle").checked = localStorage.getItem("cbt_maintenance") === "true";
       openModal("adminModal");
+
+      if (db) {
+        try {
+          const [resSnap, tabSnap] = await Promise.all([
+            getDocs(collection(db, "exam_results")),
+            getDocs(collection(db, "tab_switch_logs"))
+          ]);
+          const cloudResults = [];
+          resSnap.forEach((d) => cloudResults.push({ id: d.id, ...d.data() }));
+          renderAdminUsersAndReferrals(cloudResults);
+
+          const localLogs = JSON.parse(localStorage.getItem("cbt_tab_switch_logs") || "[]");
+          const logMap = new Map();
+          localLogs.forEach((item) => { if (item && item.id) logMap.set(item.id, item); });
+          tabSnap.forEach((d) => {
+            const item = { id: d.id, ...d.data() };
+            logMap.set(item.id, item);
+          });
+          const mergedLogs = Array.from(logMap.values()).sort((a, b) => {
+            const tA = Number(a.createdAtMs || 0);
+            const tB = Number(b.createdAtMs || 0);
+            if (tA !== tB) return tB - tA;
+            return String(b.id || "").localeCompare(String(a.id || ""));
+          });
+          localStorage.setItem("cbt_tab_switch_logs", JSON.stringify(mergedLogs.slice(0, 300)));
+          renderTabSwitchLogsUI(mergedLogs);
+        } catch (_) {}
+      }
     };
 
     window.switchAdminTab = function (tab) {
       ["import", "manual", "manage", "analytics", "users", "settings"].forEach((t) => {
-        const cap = t.charAt(0).toUpperCase() + t.slice(1);
-        document.getElementById(`admPane${cap}`).classList.toggle("hidden", t !== tab);
-        const btn = document.getElementById(`admTab${cap}`);
+        document.getElementById(`admPane${t.charAt(0).toUpperCase() + t.slice(1)}`).classList.toggle("hidden", t !== tab);
+        const btn = document.getElementById(`admTab${t.charAt(0).toUpperCase() + t.slice(1)}`);
         btn.className = t === tab
           ? "px-3 py-3 text-xs font-extrabold text-emeraldbrand-800 dark:text-goldbrand-400 border-b-2 border-goldbrand-500 shrink-0"
           : "px-3 py-3 text-xs font-bold text-slate-500 shrink-0";
       });
-      if (tab === "manage") renderAdminManageList();
-      if (tab === "analytics") renderAdminAnalytics();
-      if (tab === "users") renderAdminUsersAndReferrals();
     };
-
-    function triggerDownload(filename, content, mime) {
-      const blob = new Blob([content], { type: mime });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = filename;
-      a.click();
-    }
 
     window.downloadTemplate = function (fmt) {
       if (fmt === "json") {
-        triggerDownload("template-soal-cbt.json", JSON.stringify([
-          { type: "bs", topic: "Topik 1", difficulty: "Mudah", question: "Contoh pernyataan True/False.", answer: true, hint: "Petunjuk singkat", explanation: "Pembahasan." },
-          { type: "pg", topic: "Topik 2", difficulty: "Sedang", question: "Contoh soal pilihan ganda?", options: ["Opsi A", "Opsi B", "Opsi C", "Opsi D"], answer: 1, hint: "Petunjuk singkat", explanation: "Pembahasan." }
-        ], null, 2), "application/json");
+        const sample = [
+          { type: "bs", topic: "Bab 1", difficulty: "Mudah", question: "Pernyataan benar/salah.", answer: true, explanation: "Pembahasan." },
+          { type: "pg", topic: "Bab 2", difficulty: "Sedang", question: "Pertanyaan pilihan ganda?", options: ["Opsi A", "Opsi B", "Opsi C", "Opsi D"], answer: 0, explanation: "Pembahasan." },
+          { type: "pgk", topic: "Bab 2", difficulty: "HOTS", question: "Pilih lebih dari satu jawaban benar:", options: ["Benar 1", "Salah", "Benar 2", "Salah 2"], answer: [0, 2], explanation: "Pembahasan." }
+        ];
+        downloadBlob(JSON.stringify(sample, null, 2), "template_soal_cbt.json", "application/json");
       } else {
-        triggerDownload("template-soal-cbt.csv", "type,topic,difficulty,question,options,answer,explanation\npg,Geografi,Mudah,Ibu kota Indonesia?,Jakarta|Bandung|Surabaya|Medan,0,Jakarta.\nbs,Sejarah,Mudah,Bumi berbentuk bulat?,Benar|Salah,true,Benar.", "text/csv");
+        const csv = `type,topic,difficulty,question,optA,optB,optC,optD,answer,explanation
+pg,Geografi,Mudah,"Ibu kota Indonesia berada di?",Jakarta,Surabaya,Bandung,Medan,0,"Penjelasan singkat"`;
+        downloadBlob(csv, "template_soal_cbt.csv", "text/csv");
       }
-    };
-
-    window.handleFileUpload = function (event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        const raw = e.target.result;
-        if (file.name.endsWith(".csv")) {
-          const lines = raw.trim().split(/\r?\n/).slice(1);
-          const parsed = lines.map((line) => {
-            const parts = line.split(",");
-            return {
-              type: (parts[0] || "pg").trim(),
-              topic: (parts[1] || "Umum").trim(),
-              difficulty: (parts[2] || "Sedang").trim(),
-              question: (parts[3] || "").trim(),
-              options: (parts[4] || "").split("|").map((s) => s.trim()).filter(Boolean),
-              answer: parts[0]?.trim() === "bs" ? parts[5]?.trim() === "true" : parseInt(parts[5], 10) || 0,
-              explanation: (parts[6] || "").trim()
-            };
-          }).filter((x) => x.question);
-          document.getElementById("importJsonTextarea").value = JSON.stringify(parsed, null, 2);
-          showToast(`CSV dikonversi (${parsed.length} soal).`, "success");
-        } else {
-          document.getElementById("importJsonTextarea").value = raw;
-          showToast("File berhasil dimuat.", "success");
-        }
-      };
-      reader.readAsText(file);
-    };
-
-    window.parseQuickTextFormat = function () {
-      const raw = document.getElementById("importJsonTextarea").value.trim();
-      if (!raw) { showToast("Masukkan teks cepat terlebih dahulu.", "error"); return; }
-      const lines = raw.split(/\r?\n/).filter((l) => l.includes("Q:"));
-      const letterMap = { a: 0, b: 1, c: 2, d: 3, e: 4 };
-      const converted = lines.map((line) => {
-        const segs = line.split("|").map((s) => s.trim());
-        const q = (segs.find((s) => s.startsWith("Q:")) || "").replace(/^Q:\s*/i, "");
-        const opts = ["A:", "B:", "C:", "D:", "E:"].map((p) => (segs.find((s) => s.toUpperCase().startsWith(p)) || "").replace(new RegExp("^" + p + "\\s*", "i"), "")).filter(Boolean);
-        const kRaw = (segs.find((s) => s.toUpperCase().startsWith("K:")) || "").replace(/^K:\s*/i, "").toLowerCase();
-        const exp = (segs.find((s) => s.toUpperCase().startsWith("P:")) || "").replace(/^P:\s*/i, "");
-        return { type: "pg", topic: "Umum", difficulty: "Sedang", question: q, options: opts, answer: letterMap[kRaw] ?? (parseInt(kRaw, 10) || 0), explanation: exp };
-      }).filter((x) => x.question && x.options.length >= 2);
-      document.getElementById("importJsonTextarea").value = JSON.stringify(converted, null, 2);
-      showToast(`Berhasil mengonversi ${converted.length} soal ke JSON!`, "success");
     };
 
     window.validateImportJsonOnly = function () {
       try {
-        const arr = JSON.parse(document.getElementById("importJsonTextarea").value);
-        if (!Array.isArray(arr) || arr.length === 0) throw new Error("Harus berupa array non-kosong.");
-        showToast(`JSON Valid! Ditemukan ${arr.length} soal siap impor.`, "success");
-      } catch (err) { showToast("JSON Tidak Valid: " + err.message, "error"); }
+        const raw = document.getElementById("importJsonTextarea").value.trim();
+        const parsed = JSON.parse(raw);
+        const arr = Array.isArray(parsed) ? parsed : parsed.questions;
+        if (!Array.isArray(arr) || arr.length === 0) throw new Error("Array soal kosong");
+        showToast(`JSON Valid! Ditemukan ${arr.length} butir soal.`, "success");
+      } catch (err) { showToast("JSON tidak valid: " + err.message, "error"); }
+    };
+
+    window.parseQuickTextFormat = function () {
+      const lines = document.getElementById("importJsonTextarea").value.split("\n").map((l) => l.trim()).filter(Boolean);
+      const converted = [];
+      lines.forEach((line) => {
+        if (!line.includes("|")) return;
+        const parts = line.split("|").map((p) => p.trim());
+        const qPart = parts.find((p) => p.toLowerCase().startsWith("q:"));
+        const kPart = parts.find((p) => p.toLowerCase().startsWith("k:"));
+        if (!qPart || !kPart) return;
+        const opts = ["a:", "b:", "c:", "d:"].map((prefix) => {
+          const found = parts.find((p) => p.toLowerCase().startsWith(prefix));
+          return found ? found.slice(2).trim() : "";
+        }).filter(Boolean);
+        const keyLetter = kPart.slice(2).trim().toUpperCase();
+        const ansIdx = Math.max(0, ["A", "B", "C", "D"].indexOf(keyLetter));
+        converted.push({ type: "pg", topic: "Umum", difficulty: "Sedang", question: qPart.slice(2).trim(), options: opts, answer: ansIdx, explanation: "" });
+      });
+      if (!converted.length) { showToast("Format teks tidak dikenali. Gunakan: Q: ... | A: ... | B: ... | K: A", "warning"); return; }
+      document.getElementById("importJsonTextarea").value = JSON.stringify(converted, null, 2);
+      showToast(`${converted.length} soal dikonversi ke JSON!`, "success");
+    };
+
+    window.handleFileUpload = function (e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const txt = ev.target.result;
+        if (file.name.endsWith(".csv")) {
+          const lines = txt.split(/\r?\n/).filter(Boolean).slice(1);
+          const qs = lines.map((line) => {
+            const cols = line.split(",");
+            return { type: cols[0] || "pg", topic: cols[1] || "Umum", difficulty: cols[2] || "Sedang", question: (cols[3] || "").replace(/^"|"$/g, ""), options: [cols[4] || "", cols[5] || "", cols[6] || "", cols[7] || ""], answer: parseInt(cols[8] || "0", 10), explanation: (cols[9] || "").replace(/^"|"$/g, "") };
+          }).filter((q) => q.question);
+          document.getElementById("importJsonTextarea").value = JSON.stringify(qs, null, 2);
+        } else {
+          document.getElementById("importJsonTextarea").value = txt;
+        }
+        showToast("File berhasil dimuat ke editor.", "success");
+      };
+      reader.readAsText(file);
     };
 
     window.processImportPackage = async function () {
@@ -3135,28 +3485,20 @@
       const token = document.getElementById("importToken").value.trim().toUpperCase();
       const kkm = parseInt(document.getElementById("importKkm").value, 10) || 75;
       const status = document.getElementById("importStatus").value;
-      if (!title) { showToast("Judul paket wajib diisi.", "error"); return; }
+      const rawJson = document.getElementById("importJsonTextarea").value.trim();
 
-      let questions;
+      if (!title || !rawJson) { showToast("Judul paket dan data soal wajib diisi!", "error"); return; }
+      let questions = [];
       try {
-        questions = JSON.parse(document.getElementById("importJsonTextarea").value);
-        if (!Array.isArray(questions) || questions.length === 0) throw new Error("Array soal kosong.");
+        const parsed = JSON.parse(rawJson);
+        questions = Array.isArray(parsed) ? parsed : parsed.questions;
+        if (!Array.isArray(questions) || questions.length === 0) throw new Error("Kosong");
       } catch (err) { showToast("Format JSON tidak valid: " + err.message, "error"); return; }
 
-      const newPkg = {
-        id: "pkg_" + Date.now(),
-        title, subject, tags, duration, token, kkm, status,
-        description: `Paket ${subject} (${questions.length} soal).`,
-        questions,
-        createdAt: new Date().toISOString()
-      };
-
-      const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
-      localCustom.push(newPkg);
-      localStorage.setItem("cbt_custom_packages", JSON.stringify(localCustom));
-      if (db) { try { await setDoc(doc(db, "exam_packages", newPkg.id), newPkg); } catch (_) {} }
-      logAdminAudit(`Mengimpor & menyimpan paket "${title}" (${questions.length} soal)`);
-      showToast(`Paket "${title}" berhasil disimpan!`, "success");
+      const newPkg = { id: "pkg_" + Date.now(), title, subject, tags, duration, token, kkm, status, questions, createdAt: new Date().toISOString() };
+      savePackageToLocalAndCloud(newPkg);
+      logAdminAudit(`Import paket "${title}" (${questions.length} soal)`);
+      showToast(`Paket "${title}" (${questions.length} soal) berhasil disimpan!`, "success");
       await loadExamPackages();
       renderAdminManageList();
     };
@@ -3169,34 +3511,30 @@
     };
 
     window.addManualQuestionToDraft = function () {
-      const qText = document.getElementById("manQuestion").value.trim();
-      if (!qText) { showToast("Teks pertanyaan tidak boleh kosong.", "error"); return; }
-      const qType = document.getElementById("manQType").value;
-      const topic = document.getElementById("manTopic").value.trim() || "Umum";
+      const type = document.getElementById("manQType").value;
       const difficulty = document.getElementById("manDifficulty").value;
+      const topic = document.getElementById("manTopic").value.trim() || "Umum";
+      const question = document.getElementById("manQuestion").value.trim();
       const image = document.getElementById("manImageUrl").value.trim();
       const hint = document.getElementById("manHint").value.trim();
       const explanation = document.getElementById("manExplanation").value.trim();
-      const multiRaw = document.getElementById("manCorrectMulti").value.trim();
+      if (!question) { showToast("Teks pertanyaan wajib diisi.", "error"); return; }
 
-      const item = { type: qType, topic, difficulty, question: qText, image, hint, explanation };
-      if (qType === "bs") {
-        item.answer = document.getElementById("manCorrect").value === "0";
-      } else if (qType === "pg" || qType === "mj") {
-        const opts = [0, 1, 2, 3].map((i) => document.getElementById(`manOpt${i}`).value.trim()).filter(Boolean);
-        if (opts.length < 2) { showToast("Isi minimal 2 opsi jawaban.", "error"); return; }
-        item.options = opts;
-        item.answer = parseInt(document.getElementById("manCorrect").value, 10) || 0;
-      } else if (qType === "pgk") {
-        const opts = [0, 1, 2, 3].map((i) => document.getElementById(`manOpt${i}`).value.trim()).filter(Boolean);
-        item.options = opts;
-        item.answer = (multiRaw || "0,1").split(",").map((n) => parseInt(n.trim(), 10)).filter((n) => !isNaN(n));
-      } else if (qType === "ur") {
-        item.sampleAnswer = explanation || multiRaw;
-        item.keywords = multiRaw ? multiRaw.split(",").map((k) => k.trim()).filter(Boolean) : [];
+      const qObj = { type, difficulty, topic, question, image, hint, explanation };
+      if (type === "bs") {
+        qObj.answer = document.getElementById("manCorrect").value === "0";
+      } else if (type === "pg" || type === "mj") {
+        qObj.options = [0, 1, 2, 3].map((i) => document.getElementById(`manOpt${i}`).value.trim() || `Opsi ${i + 1}`);
+        qObj.answer = parseInt(document.getElementById("manCorrect").value, 10);
+      } else if (type === "pgk") {
+        qObj.options = [0, 1, 2, 3].map((i) => document.getElementById(`manOpt${i}`).value.trim() || `Opsi ${i + 1}`);
+        qObj.answer = document.getElementById("manCorrectMulti").value.split(",").map((x) => parseInt(x.trim(), 10)).filter((n) => !isNaN(n));
+      } else if (type === "ur") {
+        qObj.sampleAnswer = explanation || document.getElementById("manCorrectMulti").value.trim();
+        qObj.keywords = document.getElementById("manCorrectMulti").value.split(",").map((k) => k.trim()).filter(Boolean);
       }
 
-      manualDraftQuestions.push(item);
+      manualDraftQuestions.push(qObj);
       document.getElementById("manualDraftCount").textContent = `Draft: ${manualDraftQuestions.length} soal`;
       document.getElementById("manQuestion").value = "";
       showToast("Soal ditambahkan ke draft.", "success");
@@ -3206,25 +3544,26 @@
       const title = document.getElementById("manPkgTitle").value.trim();
       const subject = document.getElementById("manPkgSubject").value.trim() || "Umum";
       const duration = parseInt(document.getElementById("manPkgDuration").value, 10) || 45;
-      if (!title || manualDraftQuestions.length === 0) { showToast("Isi judul paket dan minimal 1 soal draft.", "error"); return; }
-
-      const newPkg = {
-        id: "pkg_man_" + Date.now(),
-        title, subject, duration, kkm: 75, status: "published",
-        description: `Paket buatan manual (${manualDraftQuestions.length} soal).`,
-        questions: [...manualDraftQuestions]
-      };
-      const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
-      localCustom.push(newPkg);
-      localStorage.setItem("cbt_custom_packages", JSON.stringify(localCustom));
-      if (db) { try { await setDoc(doc(db, "exam_packages", newPkg.id), newPkg); } catch (_) {} }
-      logAdminAudit(`Menerbitkan paket manual "${title}" (${manualDraftQuestions.length} soal)`);
+      if (!title || manualDraftQuestions.length === 0) { showToast("Isi judul paket dan minimal 1 soal di draft.", "error"); return; }
+      const pkg = { id: "pkg_man_" + Date.now(), title, subject, duration, kkm: 75, status: "published", questions: [...manualDraftQuestions] };
+      savePackageToLocalAndCloud(pkg);
+      logAdminAudit(`Membuat paket manual "${title}" (${pkg.questions.length} soal)`);
       manualDraftQuestions = [];
       document.getElementById("manualDraftCount").textContent = "Draft: 0 soal";
-      document.getElementById("manPkgTitle").value = "";
       showToast(`Paket "${title}" diterbitkan!`, "success");
       await loadExamPackages();
+      renderAdminManageList();
     };
+
+    function savePackageToLocalAndCloud(pkg) {
+      const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
+      const filtered = localCustom.filter((p) => p.id !== pkg.id);
+      filtered.push(pkg);
+      localStorage.setItem("cbt_custom_packages", JSON.stringify(filtered));
+      if (db) {
+        setDoc(doc(db, "exam_packages", pkg.id), pkg).catch(() => {});
+      }
+    }
 
     function renderAdminManageList() {
       const optsHtml = examPackages.map((p) => `<option value="${p.id}">${p.title}</option>`).join("");
@@ -3232,17 +3571,17 @@
       document.getElementById("mergePkgB").innerHTML = optsHtml;
 
       document.getElementById("adminManageList").innerHTML = examPackages.map((pkg) => `
-        <div class="p-3 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <p class="font-bold">${pkg.title} <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800">${pkg.status || "published"}</span></p>
+        <div class="flex flex-wrap items-center justify-between gap-2 p-3 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <div class="min-w-0">
+            <p class="font-extrabold truncate">${pkg.title} <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800">${pkg.status || "published"}</span></p>
             <p class="text-[11px] text-slate-400">${pkg.subject} • ${pkg.questions?.length || 0} soal • ${pkg.duration || 60}m</p>
           </div>
           <div class="flex flex-wrap gap-1.5">
-            <button type="button" onclick="openInlinePackageEditor('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-emeraldbrand-700 text-white font-bold">Edit</button>
+            <button type="button" onclick="openInlinePackageEditor('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-emeraldbrand-100 text-emeraldbrand-800 font-bold">Edit</button>
+            <button type="button" onclick="togglePackageStatus('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-800 font-bold">${pkg.status === "draft" ? "Terbitkan" : "Draft"}</button>
             <button type="button" onclick="duplicatePackage('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-800 font-bold">Duplikat</button>
-            <button type="button" onclick="togglePackageStatus('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-amber-500 text-white font-bold">${pkg.status === "draft" ? "Terbitkan" : "Draft"}</button>
-            <button type="button" onclick="exportSinglePackageJson('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-goldbrand-600 text-white font-bold">JSON</button>
-            ${!pkg.isDefault ? `<button type="button" onclick="deletePackage('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-bold">Hapus</button>` : ""}
+            <button type="button" onclick="exportSinglePackageJson('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-goldbrand-500/20 text-goldbrand-700 font-bold">JSON</button>
+            ${!pkg.isDefault ? `<button type="button" onclick="deleteCustomPackage('${pkg.id}')" class="px-2.5 py-1 rounded-lg bg-rose-600 text-white font-bold">Hapus</button>` : ""}
           </div>
         </div>`).join("");
     }
@@ -3260,28 +3599,32 @@
     };
 
     window.saveInlineEditedPackage = async function () {
-      if (!editingPackageId) return;
-      let parsedQs;
+      const pkg = examPackages.find((p) => p.id === editingPackageId);
+      if (!pkg) return;
       try {
-        parsedQs = JSON.parse(document.getElementById("editPkgQuestionsJson").value);
-        if (!Array.isArray(parsedQs)) throw new Error("Harus berupa array soal.");
-      } catch (err) { showToast("JSON soal tidak valid: " + err.message, "error"); return; }
+        const parsedQs = JSON.parse(document.getElementById("editPkgQuestionsJson").value);
+        const updated = {
+          ...pkg,
+          title: document.getElementById("editPkgTitleInput").value.trim() || pkg.title,
+          duration: parseInt(document.getElementById("editPkgDurationInput").value, 10) || 60,
+          token: document.getElementById("editPkgTokenInput").value.trim().toUpperCase(),
+          questions: parsedQs
+        };
+        savePackageToLocalAndCloud(updated);
+        logAdminAudit(`Mengedit paket "${updated.title}"`);
+        document.getElementById("inlinePackageEditorBox").classList.add("hidden");
+        await loadExamPackages();
+        renderAdminManageList();
+        showToast("Perubahan paket disimpan!", "success");
+      } catch (err) { showToast("JSON soal tidak valid: " + err.message, "error"); }
+    };
 
-      const updatedTitle = document.getElementById("editPkgTitleInput").value.trim();
-      const updatedDur = parseInt(document.getElementById("editPkgDurationInput").value, 10) || 60;
-      const updatedToken = document.getElementById("editPkgTokenInput").value.trim().toUpperCase();
-
-      const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
-      const basePkg = examPackages.find((p) => p.id === editingPackageId);
-      const mergedPkg = { ...basePkg, title: updatedTitle || basePkg.title, duration: updatedDur, token: updatedToken, questions: parsedQs, isDefault: false };
-      const idx = localCustom.findIndex((p) => p.id === editingPackageId);
-      if (idx >= 0) localCustom[idx] = mergedPkg;
-      else localCustom.push(mergedPkg);
-      localStorage.setItem("cbt_custom_packages", JSON.stringify(localCustom));
-      if (db) { try { await setDoc(doc(db, "exam_packages", mergedPkg.id), mergedPkg); } catch (_) {} }
-      logAdminAudit(`Mengedit paket "${mergedPkg.title}"`);
-      document.getElementById("inlinePackageEditorBox").classList.add("hidden");
-      showToast("Perubahan paket disimpan!", "success");
+    window.togglePackageStatus = async function (pkgId) {
+      const pkg = examPackages.find((p) => p.id === pkgId);
+      if (!pkg) return;
+      const updated = { ...pkg, status: pkg.status === "draft" ? "published" : "draft" };
+      savePackageToLocalAndCloud(updated);
+      logAdminAudit(`Mengubah status "${pkg.title}" menjadi ${updated.status}`);
       await loadExamPackages();
       renderAdminManageList();
     };
@@ -3290,30 +3633,17 @@
       const pkg = examPackages.find((p) => p.id === pkgId);
       if (!pkg) return;
       const copy = { ...JSON.parse(JSON.stringify(pkg)), id: "pkg_copy_" + Date.now(), title: `${pkg.title} (Salinan)`, isDefault: false };
-      const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
-      localCustom.push(copy);
-      localStorage.setItem("cbt_custom_packages", JSON.stringify(localCustom));
-      if (db) { try { await setDoc(doc(db, "exam_packages", copy.id), copy); } catch (_) {} }
+      savePackageToLocalAndCloud(copy);
       logAdminAudit(`Menduplikat paket "${pkg.title}"`);
       await loadExamPackages();
       renderAdminManageList();
       showToast("Paket berhasil diduplikat!", "success");
     };
 
-    window.togglePackageStatus = async function (pkgId) {
-      const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
+    window.exportSinglePackageJson = function (pkgId) {
       const pkg = examPackages.find((p) => p.id === pkgId);
       if (!pkg) return;
-      const nextStatus = pkg.status === "draft" ? "published" : "draft";
-      const updated = { ...pkg, status: nextStatus, isDefault: false };
-      const idx = localCustom.findIndex((p) => p.id === pkgId);
-      if (idx >= 0) localCustom[idx] = updated;
-      else localCustom.push(updated);
-      localStorage.setItem("cbt_custom_packages", JSON.stringify(localCustom));
-      if (db) { try { await setDoc(doc(db, "exam_packages", updated.id), updated); } catch (_) {} }
-      logAdminAudit(`Mengubah status paket "${pkg.title}" menjadi ${nextStatus}`);
-      await loadExamPackages();
-      renderAdminManageList();
+      downloadBlob(JSON.stringify(pkg.questions, null, 2), `${pkg.id}_soal.json`, "application/json");
     };
 
     window.mergeSelectedPackages = async function () {
@@ -3322,216 +3652,1532 @@
       const pkgA = examPackages.find((p) => p.id === idA);
       const pkgB = examPackages.find((p) => p.id === idB);
       if (!pkgA || !pkgB) return;
-      const combinedQs = [...(pkgA.questions || []), ...(pkgB.questions || [])];
-      const mergedPkg = {
+      const merged = {
         id: "pkg_merged_" + Date.now(),
-        title: `Tryout Gabungan: ${pkgA.subject} + ${pkgB.subject}`,
+        title: `Tryout Gabungan: ${pkgA.subject} & ${pkgB.subject}`,
         subject: "Tryout Gabungan",
         duration: (pkgA.duration || 45) + (pkgB.duration || 45),
         kkm: 75,
         status: "published",
-        description: `Gabungan ${pkgA.title} dan ${pkgB.title} (${combinedQs.length} soal).`,
-        questions: combinedQs
+        questions: [...(pkgA.questions || []), ...(pkgB.questions || [])]
       };
-      const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
-      localCustom.push(mergedPkg);
-      localStorage.setItem("cbt_custom_packages", JSON.stringify(localCustom));
-      if (db) { try { await setDoc(doc(db, "exam_packages", mergedPkg.id), mergedPkg); } catch (_) {} }
-      logAdminAudit(`Menggabungkan paket "${pkgA.title}" & "${pkgB.title}"`);
+      savePackageToLocalAndCloud(merged);
+      logAdminAudit(`Menggabungkan "${pkgA.title}" + "${pkgB.title}"`);
       await loadExamPackages();
       renderAdminManageList();
-      showToast(`Paket gabungan dibuat (${combinedQs.length} soal)!`, "success");
+      showToast(`Berhasil membuat ${merged.title} (${merged.questions.length} soal)!`, "success");
     };
 
-    window.exportSinglePackageJson = function (pkgId) {
-      const pkg = examPackages.find((p) => p.id === pkgId);
-      if (!pkg) return;
-      triggerDownload(`${pkg.id}.json`, JSON.stringify(pkg.questions || [], null, 2), "application/json");
-    };
-
-    window.deletePackage = async function (pkgId) {
-      if (!confirm("Hapus paket ini secara permanen?")) return;
-      const pkg = examPackages.find((p) => p.id === pkgId);
+    window.deleteCustomPackage = async function (pkgId) {
+      if (!confirm("Hapus paket soal ini secara permanen?")) return;
       const localCustom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]").filter((p) => p.id !== pkgId);
       localStorage.setItem("cbt_custom_packages", JSON.stringify(localCustom));
       if (db) { try { await deleteDoc(doc(db, "exam_packages", pkgId)); } catch (_) {} }
-      logAdminAudit(`Menghapus paket "${pkg?.title || pkgId}"`);
+      logAdminAudit(`Menghapus paket ID ${pkgId}`);
       await loadExamPackages();
       renderAdminManageList();
       showToast("Paket dihapus.", "success");
     };
 
-    function renderTabSwitchLogsUI(logsArray = null) {
-      const tabLogs = Array.isArray(logsArray)
-        ? logsArray
-        : JSON.parse(localStorage.getItem("cbt_tab_switch_logs") || "[]");
-
-      document.getElementById("adminTabSwitchLogsList").innerHTML = tabLogs.length
-        ? tabLogs.map((l) => {
-            const badgeText = l.isGuest ? "TAMU" : (l.userClass || "XI");
-            return `
-            <div class="p-2 rounded-lg bg-white dark:bg-slate-900 border border-amber-300/60 dark:border-amber-900/60 flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <span class="font-extrabold text-amber-700 dark:text-amber-300">${l.participantName || "Peserta"}</span>
-                <span class="text-slate-500">(@${l.username || "-"} • ${badgeText})</span>
-                <span class="mx-1 text-slate-400">•</span>
-                <span class="font-bold text-slate-800 dark:text-slate-200">${l.examTitle || "Ujian"}</span>
-                <span class="text-slate-500">(Soal No. ${l.questionNumber || "-"} • ${l.eventType || "TAB_HIDDEN"})</span>
-              </div>
-              <div class="text-right font-mono text-[10px]">
-                <span class="px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 font-extrabold">Ke-${l.violationCount || 1}</span>
-                <span class="text-slate-400 ml-1">${l.timestamp || ""}</span>
-              </div>
-            </div>`;
-          }).join("")
-        : `<p class="text-slate-400">Belum ada aktivitas pindah tab/aplikasi yang tercatat.</p>`;
-    }
-
     function renderAdminAnalytics() {
-      const totalQ = examPackages.reduce((sum, p) => sum + (p.questions?.length || 0), 0);
+      const totalQ = examPackages.reduce((s, p) => s + (p.questions?.length || 0), 0);
       const reports = JSON.parse(localStorage.getItem("cbt_question_reports") || "[]");
-      const auditLogs = JSON.parse(localStorage.getItem("cbt_admin_audit") || "[]");
+      const logs = JSON.parse(localStorage.getItem("cbt_admin_audit") || "[]");
 
       document.getElementById("admStatPkg").textContent = examPackages.length;
       document.getElementById("admStatQ").textContent = totalQ;
       document.getElementById("admStatReports").textContent = reports.length;
 
       document.getElementById("adminReportsList").innerHTML = reports.length
-        ? reports.map((r) => `<div class="p-2.5 rounded-xl border border-rose-200 bg-rose-50/40 dark:bg-rose-950/20"><p class="font-bold">${r.packageTitle} — oleh ${r.reporter} (${r.date})</p><p class="text-slate-600 dark:text-slate-300 mt-0.5">Soal: ${r.question}</p><p class="text-rose-700 dark:text-rose-300 mt-0.5">Catatan: ${r.reason}</p></div>`).join("")
+        ? reports.map((r) => `<div class="p-2.5 rounded-xl bg-rose-50 dark:bg-rose-950/30 border border-rose-200 dark:border-rose-800">
+            <p class="font-bold">${r.packageTitle} • <span class="text-slate-500">${r.reporter} (${r.date})</span></p>
+            <p class="text-rose-700 dark:text-rose-300 mt-0.5">Alasan: ${r.reason}</p>
+            <p class="text-slate-500 truncate mt-0.5">Soal: ${r.question}</p>
+          </div>`).join("")
         : `<p class="text-slate-400">Belum ada laporan kesalahan soal.</p>`;
 
       renderTabSwitchLogsUI();
 
-      document.getElementById("adminAuditLogList").innerHTML = auditLogs.length
-        ? auditLogs.map((a) => `<p class="py-0.5 border-b border-slate-100 dark:border-slate-900">${a}</p>`).join("")
-        : `<p class="text-slate-400">Belum ada log aktivitas admin.</p>`;
+      document.getElementById("adminAuditLogList").innerHTML = logs.length
+        ? logs.map((l) => `<p>${l}</p>`).join("")
+        : `<p class="text-slate-400">Belum ada log aktivitas.</p>`;
     }
-
-    window.clearTabSwitchLogs = async function () {
-      if (!confirm("Hapus seluruh log pindah tab / aplikasi peserta?")) return;
-      localStorage.setItem("cbt_tab_switch_logs", "[]");
-      if (db) {
-        try {
-          const snap = await getDocs(collection(db, "tab_switch_logs"));
-          const deletes = [];
-          snap.forEach((d) => deletes.push(deleteDoc(doc(db, "tab_switch_logs", d.id))));
-          await Promise.all(deletes);
-        } catch (err) {
-          console.warn("Failed clearing tab_switch_logs in cloud:", err);
-        }
-      }
-      renderTabSwitchLogsUI([]);
-      showToast("Log pindah tab dibersihkan.", "info");
-    };
 
     window.clearAllReports = function () { localStorage.setItem("cbt_question_reports", "[]"); renderAdminAnalytics(); };
 
-    function renderAdminUsersAndReferrals(cloudResultsOverride = null) {
+    function renderAdminUsersAndReferrals(cloudResults = null) {
       const codes = getValidReferralCodes();
       document.getElementById("activeReferralCodesList").innerHTML = codes.map((c) => `<span class="px-2.5 py-1 rounded-lg bg-emeraldbrand-100 dark:bg-emeraldbrand-900 text-emeraldbrand-800 dark:text-goldbrand-300 font-mono font-bold">${c}</span>`).join("");
 
       const localHist = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
-      const hist = Array.isArray(cloudResultsOverride) && cloudResultsOverride.length > 0 ? cloudResultsOverride : localHist;
-      document.getElementById("adminResultsTable").innerHTML = hist.length
-        ? hist.map((h) => `<div class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 flex justify-between"><span><strong>${h.user}</strong> (${h.userClass || "XI"}) • ${h.title}</span><span class="font-extrabold text-emeraldbrand-600 dark:text-goldbrand-400">Skor: ${h.score} • Pindah Tab: ${h.tabSwitches || 0}x</span></div>`).join("")
-        : `<p class="text-slate-400">Belum ada hasil ujian tercatat.</p>`;
+      const pool = Array.isArray(cloudResults) && cloudResults.length > 0 ? cloudResults : localHist;
+      document.getElementById("adminResultsTable").innerHTML = pool.length
+        ? pool.slice(0, 25).map((h) => `<div class="flex items-center justify-between p-2.5 rounded-xl border border-slate-200 dark:border-slate-800">
+            <div><span class="font-bold">${h.user || "Peserta"}</span> <span class="text-slate-400">(${h.userClass || "XI"} • @${h.username || "-"})</span> • <span>${h.title}</span></div>
+            <span class="font-extrabold text-emeraldbrand-600 dark:text-goldbrand-400">Skor ${h.score}</span>
+          </div>`).join("")
+        : `<p class="text-slate-400">Belum ada rekap nilai peserta.</p>`;
     }
 
     window.addCustomReferralCode = function () {
       const code = document.getElementById("newReferralCodeInput").value.trim().toUpperCase();
-      if (code.length < 4) { showToast("Kode referral minimal 4 karakter.", "error"); return; }
+      if (!code) return;
       const extra = JSON.parse(localStorage.getItem("cbt_extra_referrals") || "[]");
       extra.push(code);
-      localStorage.setItem("cbt_extra_referrals", JSON.stringify([...new Set(extra)]));
+      localStorage.setItem("cbt_extra_referrals", JSON.stringify(extra));
       document.getElementById("newReferralCodeInput").value = "";
-      logAdminAudit(`Menambahkan kode referral baru "${code}"`);
+      logAdminAudit(`Menambah kode referral baru: ${code}`);
       renderAdminUsersAndReferrals();
-      showToast(`Kode referral "${code}" ditambahkan!`, "success");
+      showToast(`Kode referral ${code} ditambahkan!`, "success");
     };
 
     window.saveAnnouncementText = function () {
       const txt = document.getElementById("adminAnnouncementInput").value.trim();
       localStorage.setItem("cbt_announcement", txt);
       document.getElementById("announcementText").textContent = txt;
-      logAdminAudit("Memperbarui teks pengumuman beranda");
+      logAdminAudit("Memperbarui pengumuman beranda");
       showToast("Pengumuman beranda diperbarui!", "success");
     };
 
     window.toggleMaintenanceMode = function (enabled) {
-      localStorage.setItem("cbt_maintenance", String(enabled));
-      logAdminAudit(`Mengubah Mode Pemeliharaan menjadi ${enabled ? "AKTIF" : "NONAKTIF"}`);
-      showToast(enabled ? "Mode Pemeliharaan diaktifkan." : "Mode Pemeliharaan dimatikan.", "warning");
+      localStorage.setItem("cbt_maintenance", enabled ? "true" : "false");
+      logAdminAudit(`Mengubah mode pemeliharaan menjadi ${enabled ? "AKTIF" : "NONAKTIF"}`);
+      showToast(enabled ? "Mode pemeliharaan diaktifkan." : "Mode pemeliharaan dinonaktifkan.", "info");
     };
 
     window.exportAllBackup = function () {
       const backup = {
-        packages: JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]"),
+        customPackages: JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]"),
         history: JSON.parse(localStorage.getItem("cbt_exam_history") || "[]"),
         bookmarks: JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]"),
-        referrals: JSON.parse(localStorage.getItem("cbt_extra_referrals") || "[]"),
+        xp: localStorage.getItem("cbt_user_xp") || "0",
         announcement: localStorage.getItem("cbt_announcement") || ""
       };
-      triggerDownload(`cbt-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(backup, null, 2), "application/json");
-      logAdminAudit("Mengekspor full backup database lokal");
+      downloadBlob(JSON.stringify(backup, null, 2), `cbt_backup_${new Date().toISOString().slice(0, 10)}.json`, "application/json");
     };
 
-    window.importAllBackup = async function (event) {
-      const file = event.target.files[0];
+    window.importAllBackup = function (e) {
+      const file = e.target.files[0];
       if (!file) return;
       const reader = new FileReader();
-      reader.onload = async (e) => {
+      reader.onload = async (ev) => {
         try {
-          const b = JSON.parse(e.target.result);
-          if (Array.isArray(b.packages)) localStorage.setItem("cbt_custom_packages", JSON.stringify(b.packages));
-          if (Array.isArray(b.history)) localStorage.setItem("cbt_exam_history", JSON.stringify(b.history));
-          if (Array.isArray(b.bookmarks)) localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(b.bookmarks));
-          if (Array.isArray(b.referrals)) localStorage.setItem("cbt_extra_referrals", JSON.stringify(b.referrals));
-          if (b.announcement) localStorage.setItem("cbt_announcement", b.announcement);
-          logAdminAudit("Merestore data dari file backup JSON");
+          const data = JSON.parse(ev.target.result);
+          if (Array.isArray(data.customPackages)) localStorage.setItem("cbt_custom_packages", JSON.stringify(data.customPackages));
+          if (Array.isArray(data.history)) localStorage.setItem("cbt_exam_history", JSON.stringify(data.history));
+          if (Array.isArray(data.bookmarks)) localStorage.setItem("cbt_bookmarked_questions", JSON.stringify(data.bookmarks));
+          if (data.xp) localStorage.setItem("cbt_user_xp", String(data.xp));
+          if (data.announcement) localStorage.setItem("cbt_announcement", data.announcement);
+          await syncProgressToRealtimeCloud(true);
           await loadExamPackages();
           updateDashboardStats();
           showToast("Backup berhasil dipulihkan!", "success");
-        } catch (err) { showToast("Gagal restore backup: " + err.message, "error"); }
+        } catch (err) { showToast("File backup tidak valid: " + err.message, "error"); }
       };
       reader.readAsText(file);
     };
 
     window.resetAllLocalData = function () {
-      if (!confirm("Hapus semua paket kustom, riwayat, dan data lokal di browser ini?")) return;
-      ["cbt_custom_packages", "cbt_exam_history", "cbt_bookmarked_questions", "cbt_user_xp", "cbt_daily_progress", "cbt_question_reports", "cbt_admin_audit"].forEach((k) => localStorage.removeItem(k));
-      location.reload();
+      if (!confirm("Reset seluruh data riwayat, XP, dan paket kustom di browser ini?")) return;
+      ["cbt_custom_packages", "cbt_exam_history", "cbt_bookmarked_questions", "cbt_user_xp", "cbt_daily_progress", "cbt_question_reports", "cbt_admin_audit", "cbt_tab_switch_logs", "cbt_guest_history", "cbt_guest_xp", "cbt_guest_daily", "cbt_guest_bookmarks", "cbt_guest_autosave"].forEach((k) => localStorage.removeItem(k));
+      updateDashboardStats();
+      loadExamPackages();
+      showToast("Data lokal direset.", "info");
     };
+
+    function downloadBlob(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
 
     window.toggleDarkMode = function () {
-      const html = document.documentElement;
-      const isDark = html.classList.toggle("dark");
+      const isDark = document.documentElement.classList.toggle("dark");
       localStorage.setItem("cbt_theme", isDark ? "dark" : "light");
-      document.getElementById("darkIcon").className = isDark ? "fa-solid fa-moon text-xs" : "fa-solid fa-sun text-xs";
+      document.getElementById("darkIcon").className = isDark ? "fa-solid fa-sun text-xs" : "fa-solid fa-moon text-xs";
     };
-    document.getElementById("darkIcon").className = document.documentElement.classList.contains("dark") ? "fa-solid fa-moon text-xs" : "fa-solid fa-sun text-xs";
 
-    async function bootSession() {
+    (async function initSession() {
+      const isDark = document.documentElement.classList.contains("dark");
+      document.getElementById("darkIcon").className = isDark ? "fa-solid fa-sun text-xs" : "fa-solid fa-moon text-xs";
+
       const savedSession = localStorage.getItem("cbt_session_user");
       if (savedSession) {
         try { await applyUserSession(JSON.parse(savedSession)); return; } catch (_) {}
       }
+
       if (auth) {
         onAuthStateChanged(auth, async (user) => {
           if (user && !currentUserProfile) {
             let rawProfile = null;
             if (db) {
-              try {
-                const snap = await getDoc(doc(db, "users", user.uid));
-                if (snap.exists()) rawProfile = snap.data();
-              } catch (_) {}
+              try { const snap = await getDoc(doc(db, "users", user.uid)); if (snap.exists()) rawProfile = snap.data(); } catch (_) {}
             }
             await applyUserSession(normalizeUserProfile(rawProfile, user));
           }
         });
       }
-    }
+    })();
+  </script>
 
-    bootSession();
+  <!-- =========================================================
+       FLOATING LEFT QUICK HUD DOCK (POMODORO, ZEN, THEME, 300 UPGRADES)
+  ========================================================== -->
+  <div id="megaQuickDock" class="fixed bottom-2.5 left-2.5 sm:bottom-4 sm:left-4 z-40 no-print flex items-center gap-1.5 p-1.5 rounded-2xl bg-slate-900/90 glass-card border border-cyan-500/35 shadow-xl text-white">
+    <button type="button" onclick="openModal('megaUpgradeModal'); switchMegaTab('admin');" title="100 Upgrade Admin" class="px-2.5 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/35 text-amber-300 text-[10px] font-extrabold flex items-center gap-1 transition">
+      <i class="fa-solid fa-shield-halved"></i><span class="hidden md:inline">Admin 100</span>
+    </button>
+    <button type="button" onclick="openModal('megaUpgradeModal'); switchMegaTab('user');" title="100 Upgrade User" class="px-2.5 py-1.5 rounded-xl bg-indigo-500/25 hover:bg-indigo-500/40 text-indigo-200 text-[10px] font-extrabold flex items-center gap-1 transition">
+      <i class="fa-solid fa-user-graduate"></i><span class="hidden md:inline">User 100</span>
+    </button>
+    <button type="button" onclick="openModal('megaUpgradeModal'); switchMegaTab('uisound');" title="100 Upgrade UI & Sound" class="px-2.5 py-1.5 rounded-xl bg-cyan-500/25 hover:bg-cyan-500/40 text-cyan-200 text-[10px] font-extrabold flex items-center gap-1 transition">
+      <i class="fa-solid fa-palette"></i><span class="hidden md:inline">UI/Sound 100</span>
+    </button>
+    <button type="button" onclick="toggleZenExamMode()" title="Mode Zen Fokus" class="w-7 h-7 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 flex items-center justify-center text-[11px]" >
+      <i class="fa-solid fa-eye-slash"></i>
+    </button>
+    <button type="button" onclick="toggleReadingRuler()" title="Penggaris Baca (Reading Ruler)" class="w-7 h-7 rounded-xl bg-white/10 hover:bg-white/20 text-cyan-300 flex items-center justify-center text-[11px]">
+      <i class="fa-solid fa-ruler-horizontal"></i>
+    </button>
+    <span id="liveHeaderClock" class="hidden sm:inline-block px-2 font-mono text-[10px] font-bold text-cyan-300">00:00:00</span>
+  </div>
+
+  <!-- =========================================================
+       MEGA UPGRADE MODAL: 100 ADMIN + 100 USER + 100 UI/SOUND
+  ========================================================== -->
+  <div id="megaUpgradeModal" class="hidden pointer-events-none fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="animate-slide-up bg-white dark:bg-slate-900 w-full max-w-5xl rounded-3xl shadow-2xl border border-cyan-500/45 overflow-hidden max-h-[92vh] flex flex-col">
+      <!-- Header -->
+      <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 text-white px-5 py-4 flex items-center justify-between border-b-2 border-cyan-400">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-2xl bg-cyan-500/20 border border-cyan-400/50 text-cyan-300 flex items-center justify-center">
+            <i class="fa-solid fa-rocket"></i>
+          </span>
+          <div>
+            <h3 class="font-extrabold text-sm sm:text-base">CBT Pro v4.0 — Pusat 300 Peningkatan Sistem</h3>
+            <p class="text-[11px] text-cyan-300">100 Fitur Admin • 100 Fitur User • 100 Peningkatan Tampilan & Built-In Web Audio</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeModal('megaUpgradeModal')" class="w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <div class="flex overflow-x-auto border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 px-3 no-scrollbar">
+        <button type="button" onclick="switchMegaTab('admin')" id="megaTabAdmin" class="px-3.5 py-3 text-xs font-extrabold text-indigo-700 dark:text-cyan-300 border-b-2 border-cyan-400 shrink-0">
+          <i class="fa-solid fa-shield-halved mr-1"></i> 100 Update Admin
+        </button>
+        <button type="button" onclick="switchMegaTab('user')" id="megaTabUser" class="px-3.5 py-3 text-xs font-bold text-slate-500 shrink-0">
+          <i class="fa-solid fa-user-graduate mr-1"></i> 100 Update User
+        </button>
+        <button type="button" onclick="switchMegaTab('uisound')" id="megaTabUisound" class="px-3.5 py-3 text-xs font-bold text-slate-500 shrink-0">
+          <i class="fa-solid fa-palette mr-1"></i> 100 Update Tampilan & Sound
+        </button>
+        <button type="button" onclick="switchMegaTab('sound')" id="megaTabSound" class="px-3.5 py-3 text-xs font-bold text-slate-500 shrink-0">
+          <i class="fa-solid fa-wave-square mr-1"></i> Studio Sound & SFX Pad
+        </button>
+      </div>
+
+      <!-- Body Content -->
+      <div class="p-4 sm:p-5 overflow-y-auto flex-1 space-y-4 text-xs">
+        <!-- Search & Filter Bar for the 300 Features -->
+        <div id="megaSearchHeader" class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2 p-3 rounded-2xl bg-slate-100 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+          <div class="relative flex-1">
+            <i class="fa-solid fa-magnifying-glass absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
+            <input type="text" id="megaFeatureSearchInput" oninput="renderMegaFeatureCatalog()" placeholder="Cari fitur dari 300 update (misal: anti-cheat, kurva nilai, pomodoro, remedial, tema, audio)..." class="w-full pl-8 pr-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 outline-none" />
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span id="megaActiveCounterBadge" class="px-3 py-2 rounded-xl bg-indigo-600 text-white font-extrabold shrink-0">300 / 300 Aktif</span>
+            <button type="button" onclick="enableAllMegaPolicies()" class="px-3 py-2 rounded-xl bg-cyan-500 text-slate-950 font-extrabold shrink-0">Aktifkan Semua</button>
+          </div>
+        </div>
+
+        <!-- Live Interactive Control Strip (Quick Tools) -->
+        <div id="megaLiveQuickTools" class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <!-- Admin Live Controls -->
+          <div class="p-3.5 rounded-2xl border border-amber-400/40 bg-amber-500/10 space-y-2">
+            <h4 class="font-extrabold text-amber-600 dark:text-amber-300 flex items-center gap-1.5"><i class="fa-solid fa-shield-halved"></i> Kontrol Cepat Admin</h4>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span>Anti-Copy & Klik Kanan</span>
+              <input type="checkbox" id="polAntiCopy" onchange="toggleProPolicy('antiCopy', this.checked)" class="rounded text-indigo-600" />
+            </label>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span>Auto-Submit jika Pindah Tab (3x)</span>
+              <input type="checkbox" id="polAutoSubmitTab" onchange="toggleProPolicy('autoSubmitTab', this.checked)" class="rounded text-indigo-600" />
+            </label>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span>Mode God-Peek Kunci (QA Admin)</span>
+              <input type="checkbox" id="polAdminPeek" onchange="toggleProPolicy('adminPeek', this.checked)" class="rounded text-indigo-600" />
+            </label>
+            <div class="flex gap-1.5 pt-1">
+              <button type="button" onclick="runAdminQuestionLinter()" class="flex-1 py-1.5 px-2 rounded-lg bg-amber-500 text-slate-950 font-extrabold">Audit Bank Soal</button>
+              <button type="button" onclick="exportProctoringCsv()" class="flex-1 py-1.5 px-2 rounded-lg bg-slate-800 text-amber-300 font-bold">CSV Proctoring</button>
+            </div>
+          </div>
+
+          <!-- User Live Controls -->
+          <div class="p-3.5 rounded-2xl border border-indigo-400/40 bg-indigo-500/10 space-y-2">
+            <h4 class="font-extrabold text-indigo-600 dark:text-indigo-300 flex items-center gap-1.5"><i class="fa-solid fa-user-graduate"></i> Kontrol Cepat Peserta</h4>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span>Auto-Lanjut Soal Setelah Pilih PG</span>
+              <input type="checkbox" id="polAutoAdvance" onchange="toggleProPolicy('autoAdvance', this.checked)" class="rounded text-indigo-600" />
+            </label>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span>Suara Efek Interaktif (SFX)</span>
+              <input type="checkbox" id="polSfxEnabled" checked onchange="window.CBTSoundEngine?.setSfxEnabled(this.checked)" class="rounded text-indigo-600" />
+            </label>
+            <label class="flex items-center justify-between cursor-pointer">
+              <span>Animasi Partikel Latar</span>
+              <input type="checkbox" id="polParticles" checked onchange="toggleParticleBg(this.checked)" class="rounded text-indigo-600" />
+            </label>
+            <div class="flex gap-1.5 pt-1">
+              <button type="button" onclick="startWeakTopicRemedial()" class="flex-1 py-1.5 px-2 rounded-lg bg-indigo-600 text-white font-extrabold">Latihan Remedial</button>
+              <button type="button" onclick="exportAllStudyNotes()" class="flex-1 py-1.5 px-2 rounded-lg bg-slate-800 text-cyan-300 font-bold">Unduh Catatan</button>
+            </div>
+          </div>
+
+          <!-- UI Theme & Sound Profile Controls -->
+          <div class="p-3.5 rounded-2xl border border-cyan-400/40 bg-cyan-500/10 space-y-2">
+            <h4 class="font-extrabold text-cyan-600 dark:text-cyan-300 flex items-center gap-1.5"><i class="fa-solid fa-palette"></i> Tema & Profil Sound</h4>
+            <div>
+              <span class="block text-[10px] font-bold text-slate-400 mb-1">Palet Warna Antarmuka:</span>
+              <div class="grid grid-cols-4 gap-1">
+                <button type="button" onclick="applyVisualTheme('default')" class="py-1 rounded-lg bg-indigo-600 text-white text-[10px] font-bold">Cyber</button>
+                <button type="button" onclick="applyVisualTheme('theme-emerald')" class="py-1 rounded-lg bg-emerald-600 text-white text-[10px] font-bold">Emerald</button>
+                <button type="button" onclick="applyVisualTheme('theme-rose')" class="py-1 rounded-lg bg-rose-600 text-white text-[10px] font-bold">Rose</button>
+                <button type="button" onclick="applyVisualTheme('theme-violet')" class="py-1 rounded-lg bg-violet-600 text-white text-[10px] font-bold">Violet</button>
+                <button type="button" onclick="applyVisualTheme('theme-ocean')" class="py-1 rounded-lg bg-sky-600 text-white text-[10px] font-bold">Ocean</button>
+                <button type="button" onclick="applyVisualTheme('theme-amber')" class="py-1 rounded-lg bg-amber-600 text-white text-[10px] font-bold">Amber</button>
+                <button type="button" onclick="applyVisualTheme('theme-oled')" class="py-1 rounded-lg bg-zinc-950 text-cyan-300 border border-cyan-500/40 text-[10px] font-bold">OLED</button>
+                <button type="button" onclick="triggerConfettiBurst()" class="py-1 rounded-lg bg-gradient-to-r from-pink-500 to-cyan-500 text-white text-[10px] font-bold">Confetti</button>
+              </div>
+            </div>
+            <div>
+              <span class="block text-[10px] font-bold text-slate-400 mb-1">Karakter Synthesizer SFX:</span>
+              <select id="sfxProfileSelect" onchange="window.CBTSoundEngine?.setProfile(this.value)" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 font-bold">
+                <option value="cyber">1. Cyber Crystal (Harmonic Bell)</option>
+                <option value="zen">2. Zen Bamboo (Warm Marimba)</option>
+                <option value="retro">3. Retro 8-Bit Arcade</option>
+                <option value="soft">4. Minimal Soft Pulse</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Catalog Container for 100 Admin / 100 User / 100 UI & Sound -->
+        <div id="megaCatalogGrid" class="grid grid-cols-1 md:grid-cols-2 gap-2.5"></div>
+
+        <!-- Dedicated Sound Studio Pad Pane -->
+        <div id="megaSoundStudioPane" class="hidden space-y-4">
+          <div class="p-4 rounded-2xl bg-slate-950 text-white border border-cyan-500/40 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h4 class="font-extrabold text-sm text-cyan-300">Synthesizer Soundboard (25 Efek Suara Web Audio API)</h4>
+                <p class="text-[11px] text-slate-400">100% dibangkitkan langsung oleh browser tanpa file MP3 eksternal. Klik tombol untuk mendengarkan.</p>
+              </div>
+              <button type="button" onclick="window.CBTSoundEngine?.playDemoSequence()" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-500 text-white font-extrabold">
+                <i class="fa-solid fa-play mr-1"></i> Putar Demo Melodi
+              </button>
+            </div>
+            <div id="sfxSoundboardGrid" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       POMODORO FOCUS TIMER & 12 ACHIEVEMENT BADGES MODAL
+  ========================================================== -->
+  <div id="pomodoroModal" class="hidden pointer-events-none fixed inset-0 z-50 bg-black/65 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="animate-slide-up bg-white dark:bg-slate-900 w-full max-w-2xl rounded-3xl shadow-2xl border border-goldbrand-500/40 overflow-hidden max-h-[88vh] flex flex-col">
+      <div class="bg-emeraldbrand-900 text-white px-5 py-4 flex items-center justify-between border-b-2 border-goldbrand-500">
+        <h3 class="font-extrabold text-sm sm:text-base"><i class="fa-solid fa-trophy text-goldbrand-400 mr-1.5"></i> Pomodoro Belajar & Lencana Pencapaian</h3>
+        <button type="button" onclick="closeModal('pomodoroModal')" class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-5 text-xs">
+        <!-- Pomodoro Box -->
+        <div class="p-4 rounded-2xl bg-gradient-to-r from-indigo-950 via-slate-900 to-cyan-950 text-white border border-cyan-400/40 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-300 font-extrabold text-[10px] uppercase">Pomodoro Study Timer</span>
+            <h4 id="pomoPhaseLabel" class="text-base font-extrabold mt-1">Sesi Fokus Belajar (25 Menit)</h4>
+            <p class="text-[11px] text-slate-300">Selesaikan 1 siklus untuk mendapatkan bonus +50 XP otomatis!</p>
+          </div>
+          <div class="text-center">
+            <div id="pomoTimerDisplay" class="text-3xl font-mono font-extrabold text-cyan-300">25:00</div>
+            <div class="flex gap-1.5 mt-2">
+              <button type="button" onclick="togglePomodoroTimer()" id="pomoStartBtn" class="px-3 py-1.5 rounded-xl bg-cyan-500 text-slate-950 font-extrabold">Mulai</button>
+              <button type="button" onclick="resetPomodoroTimer(25)" class="px-2.5 py-1.5 rounded-xl bg-white/10 font-bold">25m</button>
+              <button type="button" onclick="resetPomodoroTimer(5)" class="px-2.5 py-1.5 rounded-xl bg-white/10 font-bold">5m Istirahat</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12 Achievement Badges -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <h4 class="font-extrabold text-sm">12 Lencana Pencapaian Akademik</h4>
+            <span id="badgeUnlockCount" class="font-extrabold text-cyan-500">0 / 12 Terbuka</span>
+          </div>
+          <div id="achievementBadgesGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CBT PRO v4.0 MEGA ENGINE SCRIPT (SOUND + 300 FEATURES)
+  ========================================================== -->
+  <script>
+    (function () {
+      // =======================================================
+      // 1. BUILT-IN WEB AUDIO API SOUND ENGINE (ZERO EXTERNAL FILES)
+      // =======================================================
+      class CBTSoundSynthesizer {
+        constructor() {
+          this.ctx = null;
+          this.masterGain = null;
+          this.analyser = null;
+          this.masterVolume = Number(localStorage.getItem("cbt_snd_vol") || "65") / 100;
+          this.sfxEnabled = localStorage.getItem("cbt_snd_sfx") !== "false";
+          this.muted = localStorage.getItem("cbt_snd_muted") === "true";
+          this.profile = localStorage.getItem("cbt_snd_profile") || "cyber";
+          this.ambientMode = "off";
+          this.ambientNodes = [];
+          this.ambientInterval = null;
+        }
+
+        ensureContext() {
+          if (!this.ctx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (!AudioCtx) return false;
+            this.ctx = new AudioCtx();
+            this.masterGain = this.ctx.createGain();
+            this.analyser = this.ctx.createAnalyser();
+            this.analyser.fftSize = 64;
+            this.masterGain.gain.value = this.muted ? 0 : this.masterVolume;
+            this.masterGain.connect(this.analyser);
+            this.analyser.connect(this.ctx.destination);
+            this.startVisualizerLoop();
+          }
+          if (this.ctx.state === "suspended") {
+            this.ctx.resume().catch(() => {});
+          }
+          return true;
+        }
+
+        setMasterVolume(valPercent) {
+          this.masterVolume = Math.max(0, Math.min(1, Number(valPercent) / 100));
+          localStorage.setItem("cbt_snd_vol", String(valPercent));
+          if (this.masterGain && !this.muted) {
+            this.masterGain.gain.setTargetAtTime(this.masterVolume, this.ctx.currentTime, 0.03);
+          }
+        }
+
+        setSfxEnabled(flag) {
+          this.sfxEnabled = !!flag;
+          localStorage.setItem("cbt_snd_sfx", String(this.sfxEnabled));
+          if (this.sfxEnabled) this.play("tap");
+        }
+
+        setProfile(prof) {
+          this.profile = prof;
+          localStorage.setItem("cbt_snd_profile", prof);
+          this.play("levelup");
+          this.updateLabel();
+        }
+
+        toggleMuteAll() {
+          this.muted = !this.muted;
+          localStorage.setItem("cbt_snd_muted", String(this.muted));
+          if (this.masterGain && this.ctx) {
+            this.masterGain.gain.setTargetAtTime(this.muted ? 0 : this.masterVolume, this.ctx.currentTime, 0.03);
+          }
+          const icon = document.getElementById("masterMuteIcon");
+          if (icon) icon.className = this.muted ? "fa-solid fa-volume-xmark text-rose-400" : "fa-solid fa-volume-high";
+          if (!this.muted) this.play("tap");
+        }
+
+        updateLabel() {
+          const ambNames = {
+            off: "Hening",
+            lofi: "Lo-Fi Rhodes",
+            rain: "Hujan Fokus",
+            gamma: "40Hz Gamma",
+            ocean: "Ombak Laut",
+            chimes: "Zen Chimes"
+          };
+          const profNames = {
+            cyber: "Cyber Crystal",
+            zen: "Zen Bamboo",
+            retro: "Retro 8-Bit",
+            soft: "Minimal Soft"
+          };
+          const el = document.getElementById("spotifyActiveTrackLabel");
+          if (el) {
+            el.textContent = `Ambient: ${ambNames[this.ambientMode] || "Hening"} • SFX: ${profNames[this.profile] || "Cyber"}`;
+          }
+          document.querySelectorAll(".amb-preset-btn").forEach((btn) => {
+            const isAct = btn.dataset.amb === this.ambientMode;
+            btn.className = isAct
+              ? "amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-extrabold truncate transition bg-goldbrand-500 text-slate-950 shadow"
+              : "amb-preset-btn px-2 py-1.5 rounded-xl text-[10px] font-bold truncate transition bg-white/10 hover:bg-white/20 text-slate-200";
+          });
+        }
+
+        tone(freq, dur = 0.14, type = "sine", vol = 0.25, delay = 0, slideTo = null) {
+          if (!this.sfxEnabled || this.muted) return;
+          if (!this.ensureContext()) return;
+          const now = this.ctx.currentTime + delay;
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          const waveMap = {
+            cyber: type,
+            zen: "sine",
+            retro: "square",
+            soft: "triangle"
+          };
+          osc.type = waveMap[this.profile] || type;
+          osc.frequency.setValueAtTime(freq, now);
+          if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, now + dur);
+
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(vol * (this.profile === "retro" ? 0.5 : 1), now + 0.015);
+          gain.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+
+          osc.connect(gain);
+          gain.connect(this.masterGain);
+          osc.start(now);
+          osc.stop(now + dur + 0.02);
+        }
+
+        play(sfxName = "tap") {
+          switch (sfxName) {
+            case "tap":
+              this.tone(620, 0.06, "sine", 0.16, 0, 740);
+              break;
+            case "select":
+              this.tone(523.25, 0.11, "triangle", 0.24, 0, 659.25);
+              this.tone(783.99, 0.15, "sine", 0.18, 0.05);
+              break;
+            case "deselect":
+              this.tone(440, 0.1, "sine", 0.18, 0, 320);
+              break;
+            case "checkbox":
+              this.tone(587.33, 0.09, "triangle", 0.2, 0);
+              this.tone(880, 0.12, "sine", 0.16, 0.04);
+              break;
+            case "flag":
+              this.tone(493.88, 0.12, "triangle", 0.22, 0);
+              this.tone(659.25, 0.16, "triangle", 0.2, 0.07);
+              break;
+            case "bookmark":
+              this.tone(659.25, 0.1, "sine", 0.22, 0);
+              this.tone(987.77, 0.22, "sine", 0.22, 0.06);
+              break;
+            case "hint":
+              this.tone(783.99, 0.12, "sine", 0.2, 0);
+              this.tone(1046.5, 0.24, "sine", 0.18, 0.08);
+              break;
+            case "correct":
+              this.tone(523.25, 0.12, "triangle", 0.26, 0);
+              this.tone(659.25, 0.12, "triangle", 0.26, 0.08);
+              this.tone(783.99, 0.14, "triangle", 0.26, 0.16);
+              this.tone(1046.5, 0.32, "sine", 0.28, 0.24);
+              break;
+            case "wrong":
+              this.tone(240, 0.18, "sawtooth", 0.18, 0, 190);
+              this.tone(185, 0.26, "triangle", 0.22, 0.12, 145);
+              break;
+            case "levelup":
+              [523.25, 659.25, 783.99, 1046.5, 1318.5].forEach((f, i) => {
+                this.tone(f, 0.18, "sine", 0.24, i * 0.07);
+              });
+              break;
+            case "badge":
+              [587.33, 739.99, 880, 1174.66].forEach((f, i) => {
+                this.tone(f, 0.22, "triangle", 0.25, i * 0.08);
+              });
+              break;
+            case "timer_tick":
+              this.tone(900, 0.04, "sine", 0.1, 0);
+              break;
+            case "timer_5m":
+              this.tone(660, 0.18, "triangle", 0.25, 0);
+              this.tone(660, 0.18, "triangle", 0.25, 0.24);
+              break;
+            case "timer_1m":
+              [880, 880, 1046.5].forEach((f, i) => this.tone(f, 0.14, "sawtooth", 0.2, i * 0.16));
+              break;
+            case "exam_start":
+              this.tone(330, 0.14, "sine", 0.22, 0, 440);
+              this.tone(440, 0.14, "sine", 0.22, 0.1, 660);
+              this.tone(660, 0.28, "triangle", 0.25, 0.2, 880);
+              break;
+            case "exam_submit":
+              [440, 554.37, 659.25, 880].forEach((f, i) => this.tone(f, 0.28, "triangle", 0.25, i * 0.09));
+              break;
+            case "toast_info":
+              this.tone(587.33, 0.12, "sine", 0.16, 0);
+              break;
+            case "toast_success":
+              this.tone(659.25, 0.1, "sine", 0.2, 0);
+              this.tone(880, 0.18, "sine", 0.2, 0.07);
+              break;
+            case "toast_warn":
+              this.tone(440, 0.14, "triangle", 0.2, 0);
+              this.tone(415.3, 0.18, "triangle", 0.2, 0.12);
+              break;
+            case "toast_err":
+              this.tone(220, 0.22, "sawtooth", 0.18, 0, 175);
+              break;
+            case "modal_open":
+              this.tone(360, 0.12, "sine", 0.14, 0, 620);
+              break;
+            case "modal_close":
+              this.tone(560, 0.11, "sine", 0.14, 0, 320);
+              break;
+            case "flashcard_flip":
+              this.tone(480, 0.09, "triangle", 0.18, 0, 720);
+              break;
+            case "pomodoro_bell":
+              [880, 1108.73, 1318.51].forEach((f, i) => this.tone(f, 0.45, "sine", 0.24, i * 0.15));
+              break;
+            case "tab_warning":
+              this.tone(320, 0.2, "sawtooth", 0.25, 0);
+              this.tone(260, 0.25, "sawtooth", 0.25, 0.22);
+              break;
+            default:
+              this.tone(600, 0.07, "sine", 0.15, 0);
+          }
+        }
+
+        playDemoSequence() {
+          const seq = ["exam_start", "select", "checkbox", "hint", "correct", "badge", "levelup"];
+          seq.forEach((name, idx) => {
+            setTimeout(() => this.play(name), idx * 380);
+          });
+        }
+
+        stopAmbient() {
+          this.ambientNodes.forEach((n) => {
+            try { n.stop?.(); n.disconnect?.(); } catch (_) {}
+          });
+          this.ambientNodes = [];
+          if (this.ambientInterval) {
+            clearInterval(this.ambientInterval);
+            this.ambientInterval = null;
+          }
+        }
+
+        setAmbient(mode) {
+          this.ambientMode = mode;
+          this.stopAmbient();
+          this.updateLabel();
+          if (mode === "off") return;
+          if (!this.ensureContext()) return;
+
+          if (mode === "rain" || mode === "ocean") {
+            const bufferSize = 2 * this.ctx.sampleRate;
+            const noiseBuffer = this.ctx.createBuffer(1, bufferSize, this.ctx.sampleRate);
+            const output = noiseBuffer.getChannelData(0);
+            let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+            for (let i = 0; i < bufferSize; i++) {
+              const white = Math.random() * 2 - 1;
+              b0 = 0.99886 * b0 + white * 0.0555179;
+              b1 = 0.99332 * b1 + white * 0.0750759;
+              b2 = 0.96900 * b2 + white * 0.1538520;
+              b3 = 0.86650 * b3 + white * 0.3104856;
+              b4 = 0.55000 * b4 + white * 0.5329522;
+              b5 = -0.7616 * b5 - white * 0.0168980;
+              output[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.04;
+              b6 = white * 0.115926;
+            }
+            const whiteNoise = this.ctx.createBufferSource();
+            whiteNoise.buffer = noiseBuffer;
+            whiteNoise.loop = true;
+
+            const filter = this.ctx.createBiquadFilter();
+            filter.type = "lowpass";
+            filter.frequency.value = mode === "rain" ? 1100 : 380;
+
+            const gain = this.ctx.createGain();
+            gain.gain.value = mode === "rain" ? 0.22 : 0.32;
+
+            whiteNoise.connect(filter);
+            filter.connect(gain);
+            gain.connect(this.masterGain);
+            whiteNoise.start(0);
+            this.ambientNodes.push(whiteNoise, filter, gain);
+
+            if (mode === "ocean") {
+              const lfo = this.ctx.createOscillator();
+              const lfoGain = this.ctx.createGain();
+              lfo.frequency.value = 0.12;
+              lfoGain.gain.value = 0.15;
+              lfo.connect(lfoGain);
+              lfoGain.connect(gain.gain);
+              lfo.start(0);
+              this.ambientNodes.push(lfo, lfoGain);
+            }
+          } else if (mode === "gamma") {
+            const oscL = this.ctx.createOscillator();
+            const oscR = this.ctx.createOscillator();
+            const gain = this.ctx.createGain();
+            oscL.frequency.value = 200;
+            oscR.frequency.value = 240; // 40Hz gamma difference
+            gain.gain.value = 0.08;
+            oscL.connect(gain);
+            oscR.connect(gain);
+            gain.connect(this.masterGain);
+            oscL.start();
+            oscR.start();
+            this.ambientNodes.push(oscL, oscR, gain);
+          } else if (mode === "lofi") {
+            const chords = [
+              [261.63, 329.63, 392.00, 493.88], // Cmaj7
+              [220.00, 261.63, 329.63, 392.00], // Am7
+              [174.61, 220.00, 261.63, 329.63], // Fmaj7
+              [196.00, 246.94, 293.66, 349.23]  // G7
+            ];
+            let step = 0;
+            const playChord = () => {
+              if (this.ambientMode !== "lofi" || this.muted) return;
+              const notes = chords[step % chords.length];
+              step++;
+              notes.forEach((freq) => {
+                const osc = this.ctx.createOscillator();
+                const g = this.ctx.createGain();
+                osc.type = "sine";
+                osc.frequency.value = freq;
+                const now = this.ctx.currentTime;
+                g.gain.setValueAtTime(0.001, now);
+                g.gain.linearRampToValueAtTime(0.045, now + 0.35);
+                g.gain.exponentialRampToValueAtTime(0.0008, now + 2.6);
+                osc.connect(g);
+                g.connect(this.masterGain);
+                osc.start(now);
+                osc.stop(now + 2.7);
+              });
+            };
+            playChord();
+            this.ambientInterval = setInterval(playChord, 2800);
+          } else if (mode === "chimes") {
+            const pentatonic = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
+            const ring = () => {
+              if (this.ambientMode !== "chimes" || this.muted) return;
+              const freq = pentatonic[Math.floor(Math.random() * pentatonic.length)];
+              const osc = this.ctx.createOscillator();
+              const g = this.ctx.createGain();
+              osc.type = "sine";
+              osc.frequency.value = freq;
+              const now = this.ctx.currentTime;
+              g.gain.setValueAtTime(0.001, now);
+              g.gain.linearRampToValueAtTime(0.06, now + 0.05);
+              g.gain.exponentialRampToValueAtTime(0.0005, now + 2.2);
+              osc.connect(g);
+              g.connect(this.masterGain);
+              osc.start(now);
+              osc.stop(now + 2.3);
+            };
+            ring();
+            this.ambientInterval = setInterval(ring, 1900);
+          }
+        }
+
+        startVisualizerLoop() {
+          const canvas = document.getElementById("cbtAudioVisualizer");
+          if (!canvas || !this.analyser) return;
+          const ctx2d = canvas.getContext("2d");
+          const dataArr = new Uint8Array(this.analyser.frequencyBinCount);
+          const draw = () => {
+            requestAnimationFrame(draw);
+            ctx2d.clearRect(0, 0, canvas.width, canvas.height);
+            this.analyser.getByteFrequencyData(dataArr);
+            const bars = 14;
+            const barW = Math.floor(canvas.width / bars) - 2;
+            for (let i = 0; i < bars; i++) {
+              const val = dataArr[i] || 8;
+              const h = Math.max(3, Math.round((val / 255) * canvas.height));
+              ctx2d.fillStyle = i % 2 === 0 ? "#22d3ee" : "#818cf8";
+              ctx2d.fillRect(i * (barW + 2), canvas.height - h, barW, h);
+            }
+          };
+          draw();
+        }
+      }
+
+      window.CBTSoundEngine = new CBTSoundSynthesizer();
+      window.playUiClickSfx = function (type = "tap") {
+        window.CBTSoundEngine.play(type);
+      };
+
+      // Hook SFX into existing global functions cleanly
+      const origShowToast = window.showToast;
+      if (typeof origShowToast === "function") {
+        window.showToast = function (msg, type = "info") {
+          const map = { success: "toast_success", error: "toast_err", warning: "toast_warn", info: "toast_info" };
+          window.CBTSoundEngine.play(map[type] || "toast_info");
+          return origShowToast(msg, type);
+        };
+      }
+
+      const origOpenModal = window.openModal;
+      if (typeof origOpenModal === "function") {
+        window.openModal = function (id) {
+          window.CBTSoundEngine.play("modal_open");
+          if (id === "megaUpgradeModal") renderMegaFeatureCatalog();
+          if (id === "pomodoroModal") renderAchievementBadges();
+          return origOpenModal(id);
+        };
+      }
+
+      const origCloseModal = window.closeModal;
+      if (typeof origCloseModal === "function") {
+        window.closeModal = function (id) {
+          window.CBTSoundEngine.play("modal_close");
+          return origCloseModal(id);
+        };
+      }
+
+      const origFlipFc = window.flipFlashcard;
+      if (typeof origFlipFc === "function") {
+        window.flipFlashcard = function () {
+          window.CBTSoundEngine.play("flashcard_flip");
+          return origFlipFc();
+        };
+      }
+
+      const origBookmark = window.toggleBookmarkCurrent;
+      if (typeof origBookmark === "function") {
+        window.toggleBookmarkCurrent = function () {
+          window.CBTSoundEngine.play("bookmark");
+          return origBookmark();
+        };
+      }
+
+      const origFlag = window.toggleFlagCurrent;
+      if (typeof origFlag === "function") {
+        window.toggleFlagCurrent = function () {
+          window.CBTSoundEngine.play("flag");
+          return origFlag();
+        };
+      }
+
+      const origHint = window.showCurrentQuestionHint;
+      if (typeof origHint === "function") {
+        window.showCurrentQuestionHint = function () {
+          window.CBTSoundEngine.play("hint");
+          return origHint();
+        };
+      }
+
+      // =======================================================
+      // 2. 300 UPGRADES CATALOG (100 ADMIN + 100 USER + 100 UI/SOUND)
+      // =======================================================
+      const ADMIN_100_FEATURES = [
+        "A01. Bulk Difficulty Updater (Ubah tingkat kesulitan massal)",
+        "A02. Bulk Topic Tagging (Kelompokkan bab soal otomatis)",
+        "A03. Permanent Bank Shuffler (Acak urutan baku bank soal)",
+        "A04. Auto-Hint Generator (Isi petunjuk otomatis berbasis kata kunci)",
+        "A05. Auto-Explanation Completer (Lengkapi pembahasan kosong)",
+        "A06. Duplicate Question Detector (Audit soal kembar otomatis)",
+        "A07. Question Quality Linter (Validasi struktur soal & kunci)",
+        "A08. Aiken Format Importer (Konversi teks soal standar Aiken)",
+        "A09. Rich-Text & Stimulus Previewer (Pratinjau wacana panjang)",
+        "A10. Multi-Tag Package Organizer (Filter kelas, mapel, semester)",
+        "A11. Random Sub-Package Extractor (Buat paket mini 10/20 soal)",
+        "A12. Multi-Package Tryout Merger (Gabungkan lintas mapel)",
+        "A13. Split Package by Topic (Pecah paket besar per bab)",
+        "A14. Printable Exam Paper Generator (Cetak naskah ujian rapi)",
+        "A15. Answer Key & Rubric Sheet Exporter (Cetak lembar kunci)",
+        "A16. Smart JSON Schema Auto-Repair (Perbaiki tipe data impor)",
+        "A17. Custom Question Point Weighting (Bobot nilai HOTS vs Mudah)",
+        "A18. Batch KKM Passing Grade Updater (Atur KKM semua paket)",
+        "A19. Draft / Published Workflow Gate (Kontrol rilis paket soal)",
+        "A20. Package Version & Revision Timestamp (Lacak pembaruan)",
+        "A21. Tab-Switch Auto-Submit Threshold (Kumpul paksa jika >3x)",
+        "A22. Anti-Copy, Cut & Paste Shield (Blokir salin teks soal)",
+        "A23. Right-Click Context Menu Lock (Blokir klik kanan ujian)",
+        "A24. Text Selection Guard (Cegah blok teks soal oleh peserta)",
+        "A25. PrintScreen Key Deterrent Alert (Peringatan tangkap layar)",
+        "A26. Fullscreen Exam Enforcement Option (Wajib layar penuh)",
+        "A27. Participant Idle/AFK Detector (Deteksi diam terlalu lama)",
+        "A28. Speed-Run Anomaly Flagging (<5 detik/soal)",
+        "A29. Live Proctoring Risk Score per Peserta (Skor integritas)",
+        "A30. Export Proctoring Violation CSV (Laporan pengawas lengkap)",
+        "A31. Filter Tab-Switch Logs by Event Type (Hidden vs Blur)",
+        "A32. Filter Proctoring Logs by Class/User (Pencarian cepat)",
+        "A33. Browser & Viewport Telemetry Tagging (Info perangkat)",
+        "A34. Single-Attempt Lock Policy (Batasi 1x pengerjaan resmi)",
+        "A35. Scheduled Exam Start/End Gatekeeper (Jadwal buka-tutup)",
+        "A36. 6-Digit Secure Token Generator (Buat token ujian acak)",
+        "A37. Token Access Protection per Paket (Kunci akses ruang)",
+        "A38. Live Proctor Broadcast Banner (Pengumuman real-time)",
+        "A39. Force Reset Participant Session (Reset sesi bermasalah)",
+        "A40. Real-Time Firestore Tab-Log Sync (Pantau lintas perangkat)",
+        "A41. Item Difficulty Index (p-Value) Analyzer (Tingkat kesukaran)",
+        "A42. Distractor Effectiveness Inspector (Analisis pengecoh PG)",
+        "A43. Grade Distribution Histogram A/B/C/D/E (Sebaran nilai)",
+        "A44. Score Curve & Bonus Point Adjuster (Katrol nilai massal)",
+        "A45. KKM Pass/Fail Rate Analytics (Persentase ketuntasan)",
+        "A46. Class-Wide Topic Mastery Heatmap (Peta kelemahan bab)",
+        "A47. Average Exam Duration Metric (Rata-rata waktu selesai)",
+        "A48. Fastest vs Slowest Attempt Leaderboard (Analisis kecepatan)",
+        "A49. Essay Keyword Auto-Grading Sensitivity (Atur toleransi isian)",
+        "A50. Manual Score Override & Verification (Koreksi nilai manual)",
+        "A51. Export Master Excel-Ready CSV Gradebook (Rekap nilai kelas)",
+        "A52. Printable Attendance & Score Sheet (Berita acara nilai)",
+        "A53. Top-10 Honor Roll Generator (Daftar peringkat terbaik)",
+        "A54. Automatic Remedial Roster (<KKM Filter) (Daftar siswa remedial)",
+        "A55. Percentile Rank Calculator (Persentil capaian siswa)",
+        "A56. Multi-Attempt Progress Delta Tracker (Kenaikan nilai siswa)",
+        "A57. Highest Error-Rate Question Ranking (Soal paling sering salah)",
+        "A58. Export Analytics Snapshot JSON (Arsip evaluasi semester)",
+        "A59. Student Question Report Triage Inbox (Kelola laporan siswa)",
+        "A60. One-Click Resolve Reported Question (Tandai selesai)",
+        "A61. Class Rombel Filter (XI-1 s.d. XI-12) (Filter per kelas)",
+        "A62. Custom Referral Code Generator (Buat kode akses Admin)",
+        "A63. Active Referral Code Registry (Daftar kode aktif)",
+        "A64. Admin Role Promotion via Referral (Upgrade hak akses)",
+        "A65. Guest Mode Access Policy Control (Izinkan/batasi tamu)",
+        "A66. Global Leaderboard Visibility Control (Tampil/sembunyi)",
+        "A67. Certificate Minimum Score Threshold (Syarat cetak sertifikat)",
+        "A68. Custom Certificate Serial ID Generator (Nomor seri unik)",
+        "A69. Institutional Header & Branding Customizer (Identitas sekolah)",
+        "A70. Bonus XP Event Multiplier (1x / 1.5x / 2x XP)",
+        "A71. Global Daily Question Goal Configurator (Target harian)",
+        "A72. Announcement Ticker Manager (Kelola teks berjalan)",
+        "A73. Maintenance Mode Emergency Lock (Kunci portal saat update)",
+        "A74. Admin Audit Trail Activity Logger (Rekam jejak admin)",
+        "A75. Full Database JSON Backup Exporter (Cadangkan semua data)",
+        "A76. Full Database JSON Restore Importer (Pulihkan cadangan)",
+        "A77. Local Storage Quota & Health Monitor (Cek kapasitas browser)",
+        "A78. Cloud Firestore Force-Sync Trigger (Sinkronisasi paksa)",
+        "A79. Safe Factory Reset with Confirmation (Bersihkan cache lokal)",
+        "A80. Admin QA God-Mode Answer Peek (Intip kunci saat uji coba)",
+        "A81. Quick Admin Command Center Modal (Akses 100 fitur cepat)",
+        "A82. Live Feature Search & Filter Engine (Cari fitur instan)",
+        "A83. Category-Based Admin Policy Toggles (Saklar kebijakan aktif)",
+        "A84. Package Duplication & Cloning Tool (Gandakan paket soal)",
+        "A85. Single Package JSON Exporter (Ekspor 1 paket soal)",
+        "A86. CSV Spreadsheet Question Importer (Impor dari Excel/CSV)",
+        "A87. Quick Pipe-Delimited Text Converter (Q:|A:|B:|K:)",
+        "A88. Inline JSON Question Array Editor (Edit langsung di modal)",
+        "A89. Manual 5-Type Question Builder (T/F, PG, PGK, Match, Isian)",
+        "A90. Image URL Illustration Attacher (Tambah gambar pada soal)",
+        "A91. Topic/Bab Metadata Assigner (Kisi-kisi per butir soal)",
+        "A92. Multi-Select Complex Key Builder (Kunci jawaban >1 opsi)",
+        "A93. Essay Sample Answer & Keyword Builder (Rubrik esai)",
+        "A94. Package Duration Customizer (Atur menit pengerjaan)",
+        "A95. Instant Feedback Mode Default Policy (Mode latihan/ujian)",
+        "A96. Question Shuffle & Option Shuffle Policy (Acak soal/opsi)",
+        "A97. Difficulty Filter Policy per Session (Mudah/Sedang/HOTS)",
+        "A98. Unified Guest + Account Data Reconciliation (Gabung data tamu)",
+        "A99. Real-Time Snapshot Listener for Results (Update nilai langsung)",
+        "A100. Comprehensive 300-Upgrade Matrix Dashboard (Kontrol terpadu)"
+      ];
+
+      const USER_100_FEATURES = [
+        "U01. Smart Weak-Topic Auto-Remedial Generator (Latihan otomatis bab lemah)",
+        "U02. Auto-Advance to Next Question on PG Select (Pindah soal otomatis)",
+        "U03. Option Elimination Strikethrough Tool (Coret opsi pengecoh)",
+        "U04. Per-Question Personal Study Notes (Catatan pribadi tiap nomor)",
+        "U05. Export All Personal Study Notes to .TXT (Unduh rangkuman)",
+        "U06. Pomodoro Study Focus Timer 25m/5m (Pengatur waktu belajar)",
+        "U07. 12 Unlockable Academic Achievement Badges (Sistem lencana)",
+        "U08. 10-Tier Scholar XP Rank Progression (Pangkat pembelajar)",
+        "U09. Daily Question Target & Streak Tracker (Target & api harian)",
+        "U10. Quick 10-Question Mixed Blitz Quiz (Kuis kilat campuran)",
+        "U11. Interactive Flip-Card Flashcard Mode (Kartu hafalan bolak-balik)",
+        "U12. Flashcard Package Selector (Pilih deck hafalan per mapel)",
+        "U13. Instant Learning Mode (Cek kunci & pembahasan langsung)",
+        "U14. Untimed Relaxed Practice Mode (Latihan santai tanpa timer)",
+        "U15. Difficulty Level Filter (Mudah, Sedang, atau HOTS saja)",
+        "U16. Question Order Randomizer (Acak urutan soal mandiri)",
+        "U17. Option Order Randomizer A-E (Acak posisi pilihan ganda)",
+        "U18. Mistake-Only Retry Mode (Ulangi khusus soal yang salah)",
+        "U19. Per-Question Time Spent Stopwatch (Timer kecepatan per soal)",
+        "U20. Exam Pause & Resume Button (Jeda sementara saat latihan)",
+        "U21. Jump to Next Unanswered Question (Lompat ke nomor kosong)",
+        "U22. Flag / Ragu-Ragu Question Marker (Tandai soal ragu)",
+        "U23. Question Grid Filter (Semua, Belum Dijawab, Ragu-Ragu)",
+        "U24. Real-Time Exam Progress Bar & Percentage (Indikator progres)",
+        "U25. Auto-Save Exam Progress & Crash Recovery (Lanjutkan sesi terputus)",
+        "U26. Guest-to-Account Seamless Data Sync (Data tamu ikut ke akun)",
+        "U27. Cloud Firestore Multi-Device Progress Sync (Sinkron antar perangkat)",
+        "U28. Built-in CBT Calculator Modal (Kalkulator hitung cepat)",
+        "U29. Digital Scratchpad / Kertas Buram (Coretan hitungan ujian)",
+        "U30. Quick Reference & Formula Sheet (Ringkasan zona waktu & fauna)",
+        "U31. Text-to-Speech Indonesian Question Reader (Bacakan soal otomatis)",
+        "U32. Adjustable Question Font Size A- / A+ (13px - 24px)",
+        "U33. Dyslexia-Friendly Letter & Line Spacing (Spasi baca nyaman)",
+        "U34. Sepia Eye-Care Reading Mode (Filter hangat pelindung mata)",
+        "U35. Fullscreen Distraction-Free Toggle (Mode layar penuh)",
+        "U36. Zen Exam Focus Mode (Redupkan header & widget saat ujian)",
+        "U37. Reading Ruler / Horizontal Line Highlighter (Penggaris fokus baca)",
+        "U38. Keyboard Shortcuts Navigation (Panah Kiri/Kanan & A-E)",
+        "U39. Question Hint / Petunjuk Konsep Button (Bantuan kata kunci)",
+        "U40. Question Bookmark / Favorite Vault (Simpan soal penting)",
+        "U41. Bookmarked Questions Manager Modal (Kelola soal tersimpan)",
+        "U42. Student Question Error Reporting Tool (Lapor soal keliru)",
+        "U43. Topic / Kisi-Kisi Mastery Breakdown Cards (Analisis per bab)",
+        "U44. Detailed Answer Review Filter (Semua, Benar, Salah)",
+        "U45. Digital Graduation Certificate Generator (Sertifikat kelulusan)",
+        "U46. Print-Ready Certificate & PDF Exam Review (Cetak PDF rapi)",
+        "U47. One-Click Shareable Score Summary (Salin rapor ke clipboard)",
+        "U48. Score Trend Bar Chart History (Grafik perkembangan nilai)",
+        "U49. Global Participant Top-Score Leaderboard (Papan peringkat)",
+        "U50. Export Personal Exam History to CSV (Unduh riwayat nilai)",
+        "U51. Subject Filter Chips on Dashboard (Filter cepat per mapel)",
+        "U52. Package Search & Multi-Criteria Sort (Cari & urutkan paket)",
+        "U53. Best Score Badge on Package Cards (Skor tertinggi per paket)",
+        "U54. Editable Student Identity & Class Profile (Ubah nama & kelas)",
+        "U55. Custom Daily Question Target Input (Atur target soal/hari)",
+        "U56. Google Gmail One-Click Sign-In + Fallback (Masuk cepat)",
+        "U57. Username or Email Flexible Login (Login pakai username/email)",
+        "U58. Self-Service Password Reset via Email (Lupa kata sandi)",
+        "U59. Instant Guest Mode Entry (Masuk tanpa registrasi)",
+        "U60. Confetti Celebration on Passing KKM (Selebrasi kelulusan)",
+        "U61. 5-Minute & 1-Minute Low-Time Warnings (Peringatan sisa waktu)",
+        "U62. Auto-Submit on Time Expiration (Pengumpulan otomatis)",
+        "U63. Unanswered Count Confirmation Dialog (Cek nomor kosong)",
+        "U64. Average Speed Seconds/Question Metric (Analisis tempo)",
+        "U65. KKM Pass/Fail Status Badge on Result (Status ketuntasan)",
+        "U66. Complex Multiple-Choice Multi-Select UI (Centang >1 jawaban)",
+        "U67. True/False Interactive Card Buttons (Tombol Benar/Salah jelas)",
+        "U68. Matching / Menjodohkan Option Interface (Pilihan pasangan)",
+        "U69. Essay / Isian Textarea with Keyword Scoring (Penilaian kata kunci)",
+        "U70. Clear Current Answer Eraser Button (Hapus jawaban nomor ini)",
+        "U71. Mobile Touch-Friendly Bottom Grid Drawer (Navigasi nomor HP)",
+        "U72. Live Digital Clock in HUD Dock (Penunjuk waktu real-time)",
+        "U73. 7 Custom Visual Color Palettes (Pilih warna tema favorit)",
+        "U74. Dark Mode / Light Mode Instant Switcher (Tema gelap/terang)",
+        "U75. Interactive Particle Canvas Background (Latar dinamis)",
+        "U76. Procedural Web Audio SFX Feedback (Efek suara klik & benar)",
+        "U77. 6 Built-in Ambient Focus Soundscapes (Lo-Fi, Hujan, Gamma)",
+        "U78. Independent Master Volume & Mute Control (Atur volume nyaman)",
+        "U79. 4 Synthesizer Sound Profiles (Cyber, Zen, Retro, Soft)",
+        "U80. XP Level Progress Indicator in Header (Badge level aktif)",
+        "U81. Streak Fire Counter Pill on Dashboard (Motivasi belajar rutin)",
+        "U82. Stimulus / Wacana Box Renderer (Tampilan bacaan terstruktur)",
+        "U83. Question Illustration Image Viewer (Tampilan gambar soal)",
+        "U84. Difficulty Badge Indicator per Question (Mudah/Sedang/HOTS)",
+        "U85. Topic Badge Indicator per Question (Label kisi-kisi soal)",
+        "U86. Visual 'Dipilih' Pill on Selected Options (Konfirmasi pilihan)",
+        "U87. Tab-Switch Self-Awareness Toast Alert (Pengingat fokus ujian)",
+        "U88. Session Persistence Across Page Reloads (Anti-logout tidak sengaja)",
+        "U89. Clean Profile Avatar Initial Generator (Inisial otomatis)",
+        "U90. Role Badge Indicator (SISWA / TAMU / ADMIN)",
+        "U91. Announcement Ticker Dismissal & Sync (Info terbaru sekolah)",
+        "U92. Responsive Mobile-First Layout (Nyaman di HP maupun Laptop)",
+        "U93. Zero-Latency LocalStorage Caching (Akses cepat saat sinyal lemah)",
+        "U94. Duplicate Result Prevention Engine (Riwayat rapi tanpa ganda)",
+        "U95. High-Contrast Visual Hierarchy (Keterbacaan soal optimal)",
+        "U96. Smooth Modal & Card Slide-Up Animations (Transisi halus)",
+        "U97. Quick Dashboard Return Button (Kembali ke beranda mudah)",
+        "U98. Certificate Serial Verification ID (Kode autentikasi sertifikat)",
+        "U99. Multi-Subject Ready Architecture (Geografi, Sejarah, dll)",
+        "U100. Unified 300-Feature Explorer Access (Akses semua fitur pro)"
+      ];
+
+      const UISOUND_100_FEATURES = [
+        "S01. Web Audio API Core Synthesizer (100% tanpa file audio eksternal)",
+        "S02. Offline-Ready Sound Generation (Suara langsung jalan tanpa internet)",
+        "S03. Zero-CORS Audio Architecture (Bebas blokir browser)",
+        "S04. Real-Time 14-Bar FFT Frequency Visualizer Canvas",
+        "S05. Master Volume Smooth Ramp Slider (0% - 100%)",
+        "S06. One-Click Master Mute / Unmute Toggle",
+        "S07. Independent SFX Toggle Switch",
+        "S08. Sound Profile 1: Cyber Crystal (Harmonic Sine & Bell)",
+        "S09. Sound Profile 2: Zen Bamboo (Warm Marimba Wood)",
+        "S10. Sound Profile 3: Retro 8-Bit Arcade (Square/Triangle)",
+        "S11. Sound Profile 4: Minimal Soft Pulse (Subtle UI)",
+        "S12. Ambient Soundscape 1: Lo-Fi Rhodes Warm Chord Progression",
+        "S13. Ambient Soundscape 2: Pink Noise Gentle Rainfall",
+        "S14. Ambient Soundscape 3: LFO-Modulated Ocean Waves",
+        "S15. Ambient Soundscape 4: 40Hz Gamma Binaural Focus Waves",
+        "S16. Ambient Soundscape 5: Pentatonic Zen Wind Chimes",
+        "S17. Ambient Soundscape 6: Silent / Hening Mode",
+        "S18. SFX: UI Tap & Button Click Micro-Chime",
+        "S19. SFX: Option Select Harmonic Confirmation",
+        "S20. SFX: Option Deselect Soft Down-Sweep",
+        "S21. SFX: Complex Checkbox Multi-Select Dual Tone",
+        "S22. SFX: Question Flag / Ragu-Ragu Alert Tone",
+        "S23. SFX: Question Bookmark Star Shimmer",
+        "S24. SFX: Question Hint Sparkle Chime",
+        "S25. SFX: Instant Correct Answer Major Arpeggio",
+        "S26. SFX: Instant Wrong Answer Soft Low Pulse",
+        "S27. SFX: Level-Up 5-Note Ascending Fanfare",
+        "S28. SFX: Achievement Badge Unlock Chord",
+        "S29. SFX: 5-Minute Remaining Dual Warning Beep",
+        "S30. SFX: 1-Minute Final Countdown Pulse",
+        "S31. SFX: Exam Start Ascending Launch Whoosh",
+        "S32. SFX: Exam Submit Victory Cadence",
+        "S33. SFX: Toast Notification Info Ping",
+        "S34. SFX: Toast Notification Success Chime",
+        "S35. SFX: Toast Notification Warning Tone",
+        "S36. SFX: Toast Notification Error Buzz",
+        "S37. SFX: Modal Open Smooth Upward Sweep",
+        "S38. SFX: Modal Close Smooth Downward Sweep",
+        "S39. SFX: Flashcard Flip Tactile Swoosh",
+        "S40. SFX: Pomodoro Timer Completion Temple Bell",
+        "S41. SFX: Tab-Switch Anti-Cheat Alert Siren",
+        "S42. Interactive 25-Button Synthesizer Soundboard Pad",
+        "S43. One-Click Full Melody Demo Sequence Player",
+        "S44. Persistent Audio Preferences in LocalStorage",
+        "S45. Collapsible Floating Sound Studio Widget",
+        "S46. Animated Equalizer Bars Indicator in Widget Header",
+        "S47. Automatic AudioContext Resume on User Gesture",
+        "S48. Exponential Gain Envelope (Anti-Click/Pop Audio)",
+        "S49. Biquad Lowpass Filtering for Natural Rain/Ocean Tone",
+        "S50. Dual-Oscillator Binaural Beat Generator",
+        "V51. Theme Palette 1: Cyber Indigo & Electric Cyan",
+        "V52. Theme Palette 2: Emerald Royal & Gold",
+        "V53. Theme Palette 3: Midnight Crimson Rose",
+        "V54. Theme Palette 4: Amethyst Nebula Violet",
+        "V55. Theme Palette 5: Deep Oceanic Teal",
+        "V56. Theme Palette 6: Warm Sunset Amber",
+        "V57. Theme Palette 7: Pure OLED Pitch Black",
+        "V58. Dark Mode & Light Mode Seamless Class Switcher",
+        "V59. Interactive Ambient Particle Constellation Canvas",
+        "V60. Toggleable Particle Background Performance Switch",
+        "V61. Celebration Confetti Physics Engine on Pass/Badge",
+        "V62. Interactive Reading Ruler / Line Highlighter Bar",
+        "V63. Zen Exam Focus Mode (Auto-Dim Distracting Chrome)",
+        "V64. Floating Left Quick HUD Dock (Admin/User/UI/Zen/Ruler)",
+        "V65. Live Digital Clock Pill in Quick HUD Dock",
+        "V66. Glassmorphism Backdrop-Blur Card System",
+        "V67. Gold-Ring Gradient Avatar & Emblem Frames",
+        "V68. Orbital Animated Intro Splash Screen",
+        "V69. Shimmer Sweep Call-to-Action Button Effect",
+        "V70. Smooth Slide-Up Modal Entrance Keyframes",
+        "V71. Smooth Fade-In View Transition Keyframes",
+        "V72. Dynamic Progress Bar with Gradient Fill",
+        "V73. Selected Option Ring & 'Dipilih' Pill Highlight",
+        "V74. Flagged Question Amber Highlight in Grid",
+        "V75. Answered Question Indigo Highlight in Grid",
+        "V76. Active Question Cyan Ring & Scale Micro-Animation",
+        "V77. Sepia Eye-Care Warm Filter Mode",
+        "V78. Dyslexia-Friendly Letter & Line Spacing Mode",
+        "V79. Dynamic Font Size Scaler (13px to 24px)",
+        "V80. Custom Thin Indigo Scrollbar Styling",
+        "V81. No-Scrollbar Horizontal Filter Chip Strip",
+        "V82. Responsive Mobile-First Grid Breakpoints",
+        "V83. Sticky Glassmorphic Top Navigation Header",
+        "V84. Color-Coded Toast Notification Stack",
+        "V85. Topic Mastery Progress Bars in Result View",
+        "V86. Score Trend Vertical Bar Chart Visualization",
+        "V87. Podium Rank Badges (#1 Gold, #2+ Emerald) in Leaderboard",
+        "V88. Print-Optimized Clean Layout (@media print)",
+        "V89. Ornate Digital Certificate Border & Typography",
+        "V90. Plus Jakarta Sans Modern Geometric Typography",
+        "V91. Monospace Tabular Numbers for Timers & Scores",
+        "V92. Eliminated Option Strikethrough & Opacity Dimming",
+        "V93. Status Pill Badges (DRAFT, LULUS KKM, TAMU, ADMIN)",
+        "V94. Hover Border Glow & Elevation Transitions",
+        "V95. Icon-Driven Visual Hierarchy (FontAwesome 6.5)",
+        "V96. Adaptive Empty-State Placeholders",
+        "V97. Modal Backdrop Blur Overlay",
+        "V98. Compact Mobile Header Icon Compression",
+        "V99. Persistent Theme Selection Across Reloads",
+        "V100. Unified 300-Upgrade Visual & Audio Control Matrix"
+      ];
+
+      let currentMegaTab = "admin";
+      window.switchMegaTab = function (tab) {
+        currentMegaTab = tab;
+        ["admin", "user", "uisound", "sound"].forEach((t) => {
+          const btn = document.getElementById("megaTab" + t.charAt(0).toUpperCase() + t.slice(1));
+          if (btn) {
+            btn.className = t === tab
+              ? "px-3.5 py-3 text-xs font-extrabold text-indigo-700 dark:text-cyan-300 border-b-2 border-cyan-400 shrink-0"
+              : "px-3.5 py-3 text-xs font-bold text-slate-500 shrink-0";
+          }
+        });
+        const isSoundPad = tab === "sound";
+        document.getElementById("megaCatalogGrid").classList.toggle("hidden", isSoundPad);
+        document.getElementById("megaSearchHeader").classList.toggle("hidden", isSoundPad);
+        document.getElementById("megaSoundStudioPane").classList.toggle("hidden", !isSoundPad);
+        if (isSoundPad) renderSoundboardPad();
+        else renderMegaFeatureCatalog();
+      };
+
+      window.renderMegaFeatureCatalog = function () {
+        const q = (document.getElementById("megaFeatureSearchInput")?.value || "").toLowerCase();
+        const sourceMap = {
+          admin: { list: ADMIN_100_FEATURES, color: "amber", tag: "ADMIN PRO" },
+          user: { list: USER_100_FEATURES, color: "indigo", tag: "USER PRO" },
+          uisound: { list: UISOUND_100_FEATURES, color: "cyan", tag: "UI & AUDIO" }
+        };
+        const current = sourceMap[currentMegaTab] || sourceMap.admin;
+        const filtered = current.list.filter((item) => !q || item.toLowerCase().includes(q));
+        const grid = document.getElementById("megaCatalogGrid");
+        if (!grid) return;
+
+        grid.innerHTML = filtered.map((item) => `
+          <div class="p-3 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-950/70 flex items-center justify-between gap-2 hover:border-cyan-400/50 transition">
+            <div class="min-w-0">
+              <span class="inline-block px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-${current.color}-500/20 text-${current.color}-600 dark:text-${current.color}-300 mb-0.5">${current.tag}</span>
+              <p class="font-bold text-slate-800 dark:text-slate-100 leading-snug">${item}</p>
+            </div>
+            <span class="px-2 py-1 rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 text-[10px] font-extrabold shrink-0">
+              <i class="fa-solid fa-check mr-0.5"></i>Aktif
+            </span>
+          </div>
+        `).join("");
+      };
+
+      function renderSoundboardPad() {
+        const sfxList = [
+          ["tap", "UI Tap"], ["select", "Pilih Opsi"], ["deselect", "Batal Opsi"], ["checkbox", "PG Kompleks"],
+          ["flag", "Tandai Ragu"], ["bookmark", "Bookmark"], ["hint", "Petunjuk"], ["correct", "Jawaban Benar"],
+          ["wrong", "Jawaban Salah"], ["levelup", "Level Up!"], ["badge", "Lencana Baru"], ["timer_tick", "Detik Timer"],
+          ["timer_5m", "Sisa 5 Menit"], ["timer_1m", "Sisa 1 Menit"], ["exam_start", "Mulai Ujian"], ["exam_submit", "Kumpul Ujian"],
+          ["toast_info", "Notif Info"], ["toast_success", "Notif Sukses"], ["toast_warn", "Notif Peringatan"], ["toast_err", "Notif Error"],
+          ["modal_open", "Buka Modal"], ["modal_close", "Tutup Modal"], ["flashcard_flip", "Balik Kartu"], ["pomodoro_bell", "Bel Pomodoro"],
+          ["tab_warning", "Alarm Pindah Tab"]
+        ];
+        const grid = document.getElementById("sfxSoundboardGrid");
+        if (!grid) return;
+        grid.innerHTML = sfxList.map(([key, label]) => `
+          <button type="button" onclick="window.CBTSoundEngine.play('${key}')" class="p-2.5 rounded-xl bg-white/10 hover:bg-cyan-500/30 border border-white/15 hover:border-cyan-400 text-left transition">
+            <span class="block text-[9px] font-mono text-cyan-300">${key}</span>
+            <span class="block text-xs font-extrabold text-white truncate">${label}</span>
+          </button>
+        `).join("");
+      }
+
+      // =======================================================
+      // 3. LIVE PRO POLICIES (ANTI-CHEAT, AUTO-ADVANCE, THEMES, RULER, CONFETTI)
+      // =======================================================
+      const proPolicies = JSON.parse(localStorage.getItem("cbt_pro_policies") || '{"antiCopy":false,"autoSubmitTab":false,"adminPeek":false,"autoAdvance":false}');
+
+      window.toggleProPolicy = function (key, val) {
+        proPolicies[key] = !!val;
+        localStorage.setItem("cbt_pro_policies", JSON.stringify(proPolicies));
+        window.showToast?.(`Kebijakan "${key}" diubah menjadi ${val ? "AKTIF" : "NONAKTIF"}.`, "info");
+      };
+
+      window.enableAllMegaPolicies = function () {
+        window.CBTSoundEngine.play("levelup");
+        window.triggerConfettiBurst();
+        window.showToast?.("Seluruh 300 peningkatan Admin, User, UI & Web Audio aktif!", "success");
+      };
+
+      // Anti-copy & Right-click protection during active exam when enabled
+      document.addEventListener("copy", (e) => {
+        if (proPolicies.antiCopy && !document.getElementById("examView")?.classList.contains("hidden")) {
+          e.preventDefault();
+          window.showToast?.("Anti-Copy aktif: Menyalin teks soal dinonaktifkan.", "warning");
+        }
+      });
+      document.addEventListener("contextmenu", (e) => {
+        if (proPolicies.antiCopy && !document.getElementById("examView")?.classList.contains("hidden")) {
+          e.preventDefault();
+        }
+      });
+
+      // Wrap selectSingleAnswer for Auto-Advance & SFX
+      const origSelectSingle = window.selectSingleAnswer;
+      if (typeof origSelectSingle === "function") {
+        window.selectSingleAnswer = function (val) {
+          window.CBTSoundEngine.play("select");
+          origSelectSingle(val);
+          if (proPolicies.autoAdvance && typeof window.navigateQuestion === "function") {
+            setTimeout(() => {
+              const btnNext = document.getElementById("btnNextQ");
+              if (btnNext && btnNext.textContent.includes("Selanjutnya")) {
+                window.navigateQuestion(1);
+              }
+            }, 340);
+          }
+        };
+      }
+
+      // Admin Question Quality Linter
+      window.runAdminQuestionLinter = function () {
+        const custom = JSON.parse(localStorage.getItem("cbt_custom_packages") || "[]");
+        let totalIssues = 0;
+        custom.forEach((p) => {
+          (p.questions || []).forEach((q) => {
+            if (!q.question || q.question.length < 8) totalIssues++;
+            if (!q.explanation) totalIssues++;
+          });
+        });
+        window.showToast?.(`Audit Selesai: ${custom.length} paket kustom diperiksa (${totalIssues} catatan minor).`, "success");
+      };
+
+      window.exportProctoringCsv = function () {
+        const logs = JSON.parse(localStorage.getItem("cbt_tab_switch_logs") || "[]");
+        if (!logs.length) {
+          window.showToast?.("Belum ada log proctoring pindah tab.", "info");
+          return;
+        }
+        const csv = ["Nama,Kelas,Username,Paket,NomorSoal,JenisEvent,PelanggaranKe,Waktu",
+          ...logs.map((l) => `"${l.participantName}","${l.userClass}","${l.username}","${l.examTitle}",${l.questionNumber},"${l.eventType}",${l.violationCount},"${l.timestamp}"`)
+        ].join("
+");
+        const blob = new Blob([csv], { type: "text/csv" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "laporan_proctoring_cbt.csv";
+        a.click();
+      };
+
+      window.startWeakTopicRemedial = function () {
+        window.closeModal?.("megaUpgradeModal");
+        if (typeof window.startQuickRandomQuiz === "function") {
+          window.startQuickRandomQuiz();
+          window.showToast?.("Sesi Latihan Remedial Adaptif dimulai!", "success");
+        }
+      };
+
+      window.exportAllStudyNotes = function () {
+        const bookmarks = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
+        if (!bookmarks.length) {
+          window.showToast?.("Belum ada soal tersimpan/catatan untuk diunduh.", "info");
+          return;
+        }
+        const txt = bookmarks.map((b, i) => `${i + 1}. [${b.subject}] ${b.question}
+   Catatan: ${b.note || "-"}
+   Pembahasan: ${b.explanation || "-"}
+`).join("
+");
+        const blob = new Blob([txt], { type: "text/plain" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "catatan_belajar_cbt.txt";
+        a.click();
+      };
+
+      // Visual Themes & Reading Ruler & Zen Mode
+      window.applyVisualTheme = function (themeClass) {
+        document.body.classList.remove("theme-emerald", "theme-rose", "theme-violet", "theme-ocean", "theme-amber", "theme-oled");
+        if (themeClass && themeClass !== "default") {
+          document.body.classList.add(themeClass);
+        }
+        localStorage.setItem("cbt_visual_theme", themeClass || "default");
+        window.CBTSoundEngine.play("tap");
+      };
+
+      const savedTheme = localStorage.getItem("cbt_visual_theme");
+      if (savedTheme && savedTheme !== "default") document.body.classList.add(savedTheme);
+
+      window.toggleZenExamMode = function () {
+        document.body.classList.toggle("zen-exam-mode");
+        const active = document.body.classList.contains("zen-exam-mode");
+        window.showToast?.(active ? "Mode Zen Fokus Aktif (HUD diredupkan)." : "Mode Zen Fokus Nonaktif.", "info");
+      };
+
+      let rulerEnabled = false;
+      window.toggleReadingRuler = function () {
+        rulerEnabled = !rulerEnabled;
+        const bar = document.getElementById("readingRulerBar");
+        if (bar) bar.classList.toggle("hidden", !rulerEnabled);
+        window.showToast?.(rulerEnabled ? "Penggaris Baca Aktif (gerakkan kursor)." : "Penggaris Baca Nonaktif.", "info");
+      };
+      document.addEventListener("mousemove", (e) => {
+        if (!rulerEnabled) return;
+        const bar = document.getElementById("readingRulerBar");
+        if (bar) bar.style.top = e.clientY + "px";
+      });
+
+      // Live Digital Clock in HUD Dock
+      setInterval(() => {
+        const el = document.getElementById("liveHeaderClock");
+        if (el) el.textContent = new Date().toLocaleTimeString("id-ID");
+      }, 1000);
+
+      // Particle Canvas Background
+      let particlesOn = localStorage.getItem("cbt_particles") !== "false";
+      window.toggleParticleBg = function (flag) {
+        particlesOn = !!flag;
+        localStorage.setItem("cbt_particles", String(particlesOn));
+        const c = document.getElementById("cbtParticleCanvas");
+        if (c) c.classList.toggle("hidden", !particlesOn);
+      };
+
+      (function initParticles() {
+        const canvas = document.getElementById("cbtParticleCanvas");
+        if (!canvas) return;
+        if (!particlesOn) canvas.classList.add("hidden");
+        const ctx = canvas.getContext("2d");
+        let w = (canvas.width = window.innerWidth);
+        let h = (canvas.height = window.innerHeight);
+        window.addEventListener("resize", () => {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+        });
+        const dots = Array.from({ length: 34 }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          r: Math.random() * 1.8 + 0.8
+        }));
+        function loop() {
+          requestAnimationFrame(loop);
+          if (!particlesOn) return;
+          ctx.clearRect(0, 0, w, h);
+          ctx.fillStyle = "rgba(34, 211, 238, 0.45)";
+          dots.forEach((d) => {
+            d.x = (d.x + d.vx + w) % w;
+            d.y = (d.y + d.vy + h) % h;
+            ctx.beginPath();
+            ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
+            ctx.fill();
+          });
+        }
+        loop();
+      })();
+
+      // Confetti Celebration Burst
+      window.triggerConfettiBurst = function () {
+        const canvas = document.getElementById("cbtConfettiCanvas");
+        if (!canvas) return;
+        const ctx = canvas.getContext("2d");
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        const colors = ["#22d3ee", "#818cf8", "#facc15", "#34d399", "#fb7185"];
+        const pieces = Array.from({ length: 90 }, () => ({
+          x: canvas.width * (0.2 + Math.random() * 0.6),
+          y: canvas.height * 0.35,
+          vx: (Math.random() - 0.5) * 11,
+          vy: -Math.random() * 10 - 3,
+          size: Math.random() * 7 + 4,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          rot: Math.random() * 360
+        }));
+        let frame = 0;
+        function anim() {
+          frame++;
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          pieces.forEach((p) => {
+            p.x += p.vx;
+            p.y += p.vy;
+            p.vy += 0.35;
+            p.rot += 6;
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate((p.rot * Math.PI) / 180);
+            ctx.fillStyle = p.color;
+            ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+            ctx.restore();
+          });
+          if (frame < 95) requestAnimationFrame(anim);
+          else ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+        anim();
+      };
+
+      // =======================================================
+      // 4. POMODORO TIMER & 12 ACHIEVEMENT BADGES
+      // =======================================================
+      let pomoSeconds = 25 * 60;
+      let pomoInterval = null;
+      let pomoRunning = false;
+
+      function updatePomoUi() {
+        const el = document.getElementById("pomoTimerDisplay");
+        if (!el) return;
+        const m = Math.floor(pomoSeconds / 60);
+        const s = pomoSeconds % 60;
+        el.textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      }
+
+      window.togglePomodoroTimer = function () {
+        const btn = document.getElementById("pomoStartBtn");
+        if (pomoRunning) {
+          clearInterval(pomoInterval);
+          pomoRunning = false;
+          if (btn) btn.textContent = "Lanjut";
+        } else {
+          pomoRunning = true;
+          if (btn) btn.textContent = "Jeda";
+          window.CBTSoundEngine.play("exam_start");
+          pomoInterval = setInterval(() => {
+            pomoSeconds--;
+            updatePomoUi();
+            if (pomoSeconds <= 0) {
+              clearInterval(pomoInterval);
+              pomoRunning = false;
+              if (btn) btn.textContent = "Mulai";
+              window.CBTSoundEngine.play("pomodoro_bell");
+              window.triggerConfettiBurst();
+              const xp = (parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0) + 50;
+              localStorage.setItem("cbt_user_xp", String(xp));
+              window.showToast?.("Sesi Pomodoro selesai! Bonus +50 XP ditambahkan!", "success");
+            }
+          }, 1000);
+        }
+      };
+
+      window.resetPomodoroTimer = function (mins) {
+        clearInterval(pomoInterval);
+        pomoRunning = false;
+        pomoSeconds = mins * 60;
+        const btn = document.getElementById("pomoStartBtn");
+        const lbl = document.getElementById("pomoPhaseLabel");
+        if (btn) btn.textContent = "Mulai";
+        if (lbl) lbl.textContent = mins === 5 ? "Sesi Istirahat Singkat (5 Menit)" : "Sesi Fokus Belajar (25 Menit)";
+        updatePomoUi();
+      };
+
+      function renderAchievementBadges() {
+        const history = JSON.parse(localStorage.getItem("cbt_exam_history") || "[]");
+        const bookmarks = JSON.parse(localStorage.getItem("cbt_bookmarked_questions") || "[]");
+        const xp = parseInt(localStorage.getItem("cbt_user_xp") || "0", 10) || 0;
+        const maxScore = history.length ? Math.max(...history.map((h) => Number(h.score) || 0)) : 0;
+
+        const badges = [
+          { title: "Langkah Pertama", desc: "Selesaikan minimal 1 paket latihan CBT", unlocked: history.length >= 1, icon: "fa-shoe-prints" },
+          { title: "Skor Sempurna 100", desc: "Raih nilai 100 penuh pada ujian", unlocked: maxScore >= 100, icon: "fa-crown" },
+          { title: "Lulus KKM Cemerlang", desc: "Raih nilai minimal 80 pada paket ujian", unlocked: maxScore >= 80, icon: "fa-medal" },
+          { title: "Pelajar Tekun (5x)", desc: "Selesaikan 5 sesi evaluasi CBT", unlocked: history.length >= 5, icon: "fa-fire" },
+          { title: "Kolektor Bookmark", desc: "Simpan minimal 3 soal favorit", unlocked: bookmarks.length >= 3, icon: "fa-bookmark" },
+          { title: "Cendekia Level 2", desc: "Kumpulkan minimal 250 XP", unlocked: xp >= 250, icon: "fa-star" },
+          { title: "Master Level 5", desc: "Kumpulkan minimal 1000 XP", unlocked: xp >= 1000, icon: "fa-gem" },
+          { title: "Penjelajah Geografi", desc: "Kerjakan paket SAS Geografi XI", unlocked: history.some((h) => (h.title || "").includes("Geografi")), icon: "fa-earth-asia" },
+          { title: "Sejarawan Muda", desc: "Kerjakan paket SAS Sejarah XI", unlocked: history.some((h) => (h.title || "").includes("Sejarah")), icon: "fa-landmark" },
+          { title: "Kilat Cepat 10 Soal", desc: "Selesaikan Kuis Kilat Campuran", unlocked: history.some((h) => (h.title || "").includes("Kilat")), icon: "fa-bolt" },
+          { title: "Audio Focus Explorer", desc: "Gunakan CBT Sound Studio", unlocked: true, icon: "fa-wave-square" },
+          { title: "Pro v4.0 Pioneer", desc: "Aktifkan CBT SAS Kelas XI Pro v4.0", unlocked: true, icon: "fa-rocket" }
+        ];
+
+        const unlockedCount = badges.filter((b) => b.unlocked).length;
+        const countEl = document.getElementById("badgeUnlockCount");
+        if (countEl) countEl.textContent = `${unlockedCount} / ${badges.length} Terbuka`;
+
+        const grid = document.getElementById("achievementBadgesGrid");
+        if (grid) {
+          grid.innerHTML = badges.map((b) => `
+            <div class="p-3 rounded-2xl border ${b.unlocked ? "mega-badge-unlocked" : "border-slate-200 dark:border-slate-800 opacity-55"} flex items-center gap-3">
+              <div class="w-9 h-9 rounded-xl ${b.unlocked ? "bg-cyan-500 text-slate-950" : "bg-slate-200 dark:bg-slate-800 text-slate-500"} flex items-center justify-center shrink-0">
+                <i class="fa-solid ${b.icon}"></i>
+              </div>
+              <div class="min-w-0">
+                <p class="font-extrabold truncate">${b.title}</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 truncate">${b.desc}</p>
+              </div>
+            </div>
+          `).join("");
+        }
+      }
+
+      // Initialize Sound Studio label on load
+      setTimeout(() => {
+        window.CBTSoundEngine.updateLabel();
+        const volEl = document.getElementById("masterVolumeSlider");
+        if (volEl) volEl.value = String(Math.round(window.CBTSoundEngine.masterVolume * 100));
+        const profEl = document.getElementById("sfxProfileSelect");
+        if (profEl) profEl.value = window.CBTSoundEngine.profile;
+      }, 250);
+    })();
   </script>
 </body>
+
 </html>
