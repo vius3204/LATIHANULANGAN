@@ -4338,7 +4338,7 @@
       return (lower.includes("type") || lower.includes("tipe")) && (lower.includes("question") || lower.includes("pertanyaan") || lower.includes("soal"));
     }
 
-    window.downloadTemplate = function (format) {
+   window.downloadTemplate = function (format) {
       if (format === "json") {
         const sample = [
           { type: "bs", topic: "Letak Wilayah", difficulty: "Mudah", question: "Indonesia terletak di antara Benua Asia dan Benua Australia.", answer: true, hint: "Perhatikan letak geografis.", explanation: "BENAR." },
@@ -4361,18 +4361,17 @@
         downloadTextFile(JSON.stringify(sample, null, 2), "template-soal-5-model-v4_2.json", "application/json");
       } else {
         const csvLines = [
-          "type,topic,difficulty,question,optA,optB,optC,optD,optE,answer,hint,explanation",
-          "bs,Letak Astronomis,Mudah,"Letak astronomis Indonesia berada pada 6 LU - 11 LS dan 95 BT - 141 BT sehingga terbagi menjadi 3 zona waktu.","","","","","",true,"Bentang bujur 46 derajat dibagi 15 derajat per zona","BENAR. Indonesia terbagi menjadi WIB, WITA, dan WIT."",
-          "pg,Zona Waktu,Sedang,"Jika di Surabaya (WIB) pukul 19.30, maka di Jayapura (WIT) menunjukkan pukul...","17.30 WIT","18.30 WIT","20.30 WIT","21.30 WIT","22.30 WIT",D,"Selisih WIB ke WIT adalah +2 jam","19.30 + 2 jam = 21.30 WIT."",
-          "pgk,Letak Geografis,HOTS,"Pilihlah pernyataan yang merupakan dampak letak geografis Indonesia (pilih lebih dari satu):","Berada pada posisi silang jalur perdagangan dunia","Dipengaruhi angin muson yang memicu musim hujan dan kemarau","Terbagi menjadi tiga zona waktu (WIB, WITA, WIT)","Memiliki keanekaragaman budaya akibat akulturasi pelayaran","","A,B,D","Bedakan dampak letak geografis dan astronomis","Pembagian 3 zona waktu merupakan dampak letak astronomis."",
-          "mj,Puspa Nasional,Mudah,"Pasangkan jenis puspa nasional berikut dengan nama bunga yang tepat melalui menu dropdown!","Puspa Bangsa => Melati Putih (Jasminum sambac)","Puspa Pesona => Anggrek Bulan (Phalaenopsis amabilis)","Puspa Langka => Padma Raksasa (Rafflesia arnoldii)","","","Bunga Bangkai (Amorphophallus titanum)","Ingat Keppres No. 4 Tahun 1993","Melati Putih (Bangsa), Anggrek Bulan (Pesona), dan Rafflesia arnoldii (Langka)."",
-          "ur,Fauna Indonesia,Sedang,"Sebutkan dua garis khayal utama yang membagi wilayah persebaran fauna di Indonesia!","wallace|weber","","","","","Garis Wallace dan Garis Weber | Wallace dan Weber","Satu di barat Sulawesi, satu di timur Sulawesi","Garis Wallace memisahkan Asiatis-Peralihan, sedangkan Garis Weber memisahkan Peralihan-Australis.""
+          'type,topic,difficulty,question,optA,optB,optC,optD,optE,answer,hint,explanation',
+          'bs,Letak Astronomis,Mudah,"Letak astronomis Indonesia berada pada 6 LU - 11 LS dan 95 BT - 141 BT sehingga terbagi menjadi 3 zona waktu.","","","","","",true,"Bentang bujur 46 derajat dibagi 15 derajat per zona","BENAR. Indonesia terbagi menjadi WIB, WITA, dan WIT."',
+          'pg,Zona Waktu,Sedang,"Jika di Surabaya (WIB) pukul 19.30, maka di Jayapura (WIT) menunjukkan pukul...","17.30 WIT","18.30 WIT","20.30 WIT","21.30 WIT","22.30 WIT",D,"Selisih WIB ke WIT adalah +2 jam","19.30 + 2 jam = 21.30 WIT."',
+          'pgk,Letak Geografis,HOTS,"Pilihlah pernyataan yang merupakan dampak letak geografis Indonesia (pilih lebih dari satu):","Berada pada posisi silang jalur perdagangan dunia","Dipengaruhi angin muson yang memicu musim hujan dan kemarau","Terbagi menjadi tiga zona waktu (WIB, WITA, WIT)","Memiliki keanekaragaman budaya akibat akulturasi pelayaran","","A,B,D","Bedakan dampak letak geografis dan astronomis","Pembagian 3 zona waktu merupakan dampak letak astronomis."',
+          'mj,Puspa Nasional,Mudah,"Pasangkan jenis puspa nasional berikut dengan nama bunga yang tepat melalui menu dropdown!","Puspa Bangsa => Melati Putih (Jasminum sambac)","Puspa Pesona => Anggrek Bulan (Phalaenopsis amabilis)","Puspa Langka => Padma Raksasa (Rafflesia arnoldii)","","","Bunga Bangkai (Amorphophallus titanum)","Ingat Keppres No. 4 Tahun 1993","Melati Putih (Bangsa), Anggrek Bulan (Pesona), dan Rafflesia arnoldii (Langka)."',
+          'ur,Fauna Indonesia,Sedang,"Sebutkan dua garis khayal utama yang membagi wilayah persebaran fauna di Indonesia!","wallace|weber","","","","","Garis Wallace dan Garis Weber | Wallace dan Weber","Satu di barat Sulawesi, satu di timur Sulawesi","Garis Wallace memisahkan Asiatis-Peralihan, sedangkan Garis Weber memisahkan Peralihan-Australis."'
         ];
         downloadTextFile("\uFEFF" + csvLines.join("\n"), "template-soal-5-model-cbt.csv", "text/csv;charset=utf-8");
         showToast("Template CSV 5 Model Soal (termasuk PG Kompleks & Menjodohkan Dropdown) berhasil diunduh!", "success");
       }
     };
-
     window.parseCsvTextInTextarea = function () {
       const raw = document.getElementById("importJsonTextarea").value.trim();
       if (!raw) { showToast("Tempel teks CSV terlebih dahulu.", "warning"); return; }
